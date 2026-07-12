@@ -37,7 +37,6 @@ if ($("#KK span.Kanji").html().trim()!== "") {
 }
 {{/Kanji}}
 
-
 $('body').addClass('example');
 
 $( "#przod, #tyl, #KK, .tagi, #answer, #DodatkoweInformacjePL, #DodatkoweInformacje, #example" ).animate({
@@ -264,5 +263,6 @@ if ($('.Kanji').text().includes('何方')) {
 }
 
 $('.Kanji').html($('.Kanji').html().replace(/か？/g, 'か。'));
+
 
 </script>

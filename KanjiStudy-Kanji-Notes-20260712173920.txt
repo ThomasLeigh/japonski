@@ -16,6 +16,7 @@
 僵 Wieżowiec, niczym klocek na klocku, może runąć w skutek trzęsienia ziemi.
 旭 Słońce o dziewiątej.
 丱 Gatunek sukulenta, kaktus. Występuje w USA, jest symbolem stanu Arizona.
+丶 komponent
 亅 Komponent.
 佯 Wilk w owczej skórze (owca po prawej).
 侫 Zwodnicze pochlebstwa.
@@ -35,7 +36,7 @@
 刪 Redukcja kanonu lektur szkolnych.
 儚 Z fizjologicznego punktu widzenia sen (znak snu po prawej stronie - 夢) trwa jest tak naprawdę bardzo przelotnym zjawiskiem.
 冏 Słońce jasno świeci przez okno z udrapowanymi zasłonkami.
-冂 Komponent.
+冂 komponent
 倨 Duma ze zdobiącego własne domostwo („pod klamką”) antyku w tokonomie (tradycyjnej japońskiej alkowie).
 冕 Ukoronowany zając ;) .
 僭 Ciąg dalszy bitwy męż... samców o szafeczkę ;) .
@@ -64,8 +65,11 @@
 掠 Obrabowanie stolicy.
 擅 Woli wstawać gdy słońce jest wysoko na niebie, niż o brzasku.
 扶 Pomocna dłoń męża.
+本 licznik
 画 Pędzel zanurzony w wiadrze z farbą.
 疂 licznik
+旬 <b>Przedrostek deka~</b> - dziesięć razy więcej, niż jednostka bazowa (po przedrostku).
+斤 komponent
 弗 Czy 「弗」 zawsze oznaczało dolara?\n\nOtóż - przynajmniej wg sztucznej inteligencji (https://t.me/askplexbot) - okazuje się, że nie: pierwej w Chinach (w starochińskim) znak ów oznaczał „nie” lub „zaprzeczenie” (etymologia z okresu oracle bone script, gdzie łączy się elementy „nie” ze „strzałą” symbolizującą brak lub odmowę).\n\nW XIX wieku, w kontekście kontaktów handlowych z Zachodem oraz podobieństwa dotychczasowej wymowy tego znaku (fú) do wymowy franka (waluta; frāngkè) Chińczycy zaczęli używać 「弗」 również w znaczeniu tejże waluty.\n\nNa początku XX wieku w Republice Chińskiej postąpiono krok dalej i rozszerzono znaczenie o „dolara” (choć zdaje się to już niemal niezwiązane z fonetyką, a co najwyżej podobieństwem kształtu).
 樗 Gatunek drzewa.
 煽 Wzmaganie ognia wachlowaniem.
@@ -89,6 +93,7 @@
 捕 Po raz pierwszy udało się schwytać świetlika w piersiówce.
 昧 (Jeszcze nie) baran.
 袈 Miękka tkanina płaszczowa z wełny wielbłądziej.
+匚 komponent
 匣 Bento z przegródkami.
 匕 Komponent.
 缶 komponent
@@ -100,6 +105,7 @@
 匳 Szminka, para tuszów do rzęs i pędzelków do domowego makijażu.
 卮 Kielich siekiernie mocnego trunku ;) (lewy górny komponent przypomina znak siekiery).
 匸 Komponent.
+卩 komponent
 念 Teraz czas dla serca.
 阜 komponent
 量 Duża ilość ryżu.
@@ -111,8 +117,10 @@
 件 Sprawa z krową.
 採 Zrywanie wisienek z drzewa.
 桜 Mon chérie.\n\nW Japonii rok szkolny i rok obrotowy zaczyna się w kwietniu, a kończy w marcu, kiedy kwitną wiśnie. Dlatego wiśnia jest roślinnym symbolem ukończenia szkoły, a także nowego początku.\n\n<a href="https://play.google.com/store/apps/details?id=com.busuu.android.enc ">źródło »</a>
-支 Komponent.
+支 komponent
+枝 licznik
 招 Kusi, wskazując sugestywnie starożytny miecz na postumencie...
+条 licznik
 異 Kręgi (kwadraty ;) ?) zbożowe na polu.\n\nMoja audycja o frapujących konceptach przedstawionych przez panią Dolores Cannon - w tym o nowatorskim ujęciu zjawiska kręgów zbożowych: https://moliumpodcast.blogspot.com/2015/11/molium-10-dolores-cannon-poszerzanie.html#post .
 任 Odpowiedzialność rodzicielska w związku z dziewiątki miesiącem ciąży.
 富 „Apetyt rośnie w miarę jedzenia”.
@@ -130,6 +138,7 @@
 姻 Duża sprawa dla kobiety.
 渦 Pralka automatyczna.
 旺 Słoneczne kwitnące włości dobrego władcy.
+乙 komponent
 穏 Bezpiecznie otulony.
 嫁 Panna młoda w welonie.
 蓋 Do kompletu razem z talerzem pokrywka.
@@ -140,6 +149,7 @@
 偽 <a href="https://jaktamjaponski.blogspot.com/2025/01/smaczek-dla-studiujacych-kanji-ten-znak.html ">„Kłamstwo” z manierą Shina ;) »</a>
 恐 Z lęku schował się pod stołem.
 巾 komponent
+琴 Rodzaj cytry, zwykle z 13-stoma strunami.\n\nDo gry umieszczana jest poziomo na podłodze - grający klęka lub siada na niskim stołeczku po prawej stronie instrumentu.
 靴 Buty na zmianę.
 碁 Rozgrywana przez dwóch graczy czarnymi i białymi kamieniami na kwadratowej tablicy, przy czym celem gry jest blokada kamieni przeciwnika (otoczeniu swoimi pionami jak największego terytorium na planszy).\n\nWywodzi się od starochińskiej gry sprzed 4 tys. lat, uznawana za narodową grę japońską (ostateczne zasady ustalono ok. VIII w. w Japonii).
 洪 Wylewająca się woda z baseniku.
@@ -147,8 +157,10 @@
 肯 Na czym stanęło?
 剛 Podnoszenie ciężarów, sztanga.
 克 Przezwyciężyć śmierć.
+拶 Wieczór nadciąga.
 撮 Uwspółcześnione - a wcześniejsze znaczenie 「撮」.\n\nDziś znak 「撮」 znany jest ze znaczeń „migawka, fotka, zdjęcie, robienie zdjęcia” - jest to oczywiście wersja uwspółcześniona, jako że znak istniał na wieki przed oficjalnym wynalezieniem fotografii. Wg <a href="https://www.perplexity.ai">sztucznej inteligencji</a> w przeszłości znaczył „szczypać, chwytać palcami, zbierać małe ilości” - a wyewoluował (co w Japonii miało miejsce w XIX w. wraz z wprowadzeniem fotografii) do znaczenia fotograficznego na bazie jej przenośnego postrzegania, jako „chwytania chwili”, „łapania obrazu” (niczym coś małego, ulotnego).
 伺 Odwiedzić czyjąś klamkę.
+祉 Niech zatrzyma się i trwa.
 軸 Oś w samochodzie.
 執 Pełna radość ujmująca za serce.
 疾 „(...) zawsze myślałam, że gdziekolwiek okazywane pośpiech i niecierpliwość oddzielają od szacunku dla Stwórcy (...).” (Marie Corelli, „Romans dwóch światów”)
@@ -174,11 +186,13 @@
 逐 Gonienie świnki.
 抽 Wyciągnij los z pudełka z losami.
 坪 Jednostka powierzchni, około 3,3 m2.
+抵 Szlachetny ród błękitnej krwi, który stać na opór.
 斗 komponent
 棟 Górna pozioma krawędź dachu stanowiąca przecięcie połaci dachowych.
 盗 Zabierać z czyjegoś talerza.
 督 Wujek dzielący się swoim doświadczeniem.
 曇 Chmura przesłaniająca słońce.
+把 licznik
 嵜 Ląd mocno wysunięty w morze lub inny zbiornik wodny.
 怖 „Kurczaczek” boi się, widząc coś strasznego: ktoś przebrał się za ducha, narzucając na siebie prześcieradło :) .
 柄 Projekt trzeciej klasy.
@@ -195,6 +209,7 @@
 円 Współczesna uproszczona forma 圓 (z Jinmeiyou).
 気 Nowa postać.
 線 Biała woda.
+工 komponent
 昭 Błyszczący w świetle słońca miecz na postumencie.
 深 Wodorosty głęboko pod taflą wody z powierzchniowymi glonami.
 皮 komponent
@@ -203,6 +218,7 @@
 軽 Lekkie UFO lewitujące nad lasem.
 送 Eskortujący samuraj.
 信 Brać coś na słowo.
+士 komponent
 挙 Podnoszę dłoń, gdyż mam plan.
 欠 komponent
 課 Owoc pracy pisarza.
@@ -239,17 +255,18 @@
 埣 Ziemia (lewa strona), na której ktoś postawił krzyżyk (gdyż jest jałowa).
 塋 Znicze na nagrobku.
 佐 Lewy asystent ;) .
-墸 Kanji-widmo
+墸 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 壙 Szeroka, żółta dziura.
-壥 Kanji-widmo
+壥 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 壹 Czcigodna fasola jest numerem jeden w Japonii ;) .
 壼 Pałacowe korytarze z mozaiką podłogową.
 夂 komponent
+夊 Odmiana komponentu.
 夸 Stereotypowe szczycenie się z czegoś dużego i zwisającego, hahaha ;) !
 奐 Duża jasność dochodzi przez widne okno.
 奠 Decyzja obwieszczona przez okno w Watykanie.
 妍 PIękno - część znaku przypomina znak liczby Pi.
-妛 Kanji-widmo
+妛 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 妝 Kobieta stojąca w garderobie z wieszakami.
 姆 Kobieta karmiąca piersią obce dziecko.
 姑 Stereotypową teściową niektórzy woleliby obcować w urnie ;) .
@@ -268,10 +285,11 @@
 孀 Kobieta, której zmroziło serce (prawy komponent).
 孥 Kobieta, ponadto (prawy komponent) z dzieckiem.
 孺 Dziecko jest zwykle istotą bardziej w potrzebie (prawy komponent).
-宀 Komponent.
+宀 komponent
 尅 Pokonać śmierć (urna z nóżkami ;) ).
 屮 Komponent.
 岾 Góra Przepowiedni.
+峪 dolina
 崔 Idealne miejsce dla pikującego doświadczonego ptaka.
 崕 Z drzewami zasadzonymi, by zapobiec osuwaniu się gruntu.
 嵒 Górskie głazy.
@@ -291,6 +309,7 @@
 灸 Technika leczenia przy pomocy przyżegań.
 怯 Pierwszy do ucieczki.
 桐 Nazwę nadano na cześć Królowej Holandii Anny Pawłownej Romanow.\n\nZ uwagi na przypominające pióra feniksa liście, zwana również „drzewem feniksa” (sercowaty kształt z długimi, spiczastymi końcami, przypominającymi rozpostarte pióra feniksa; szerokie u podstawy, wiotkie i lekkie, z lekkim owłosieniem po spodzie; w mitologii chińskiej feniks gniazduje w takich drzewach, oznaczając odrodzenie i elegancję).\n\nźródła: [1](https://pl.wikipedia.org/wiki/Paulownia) + [2](https://t.me/askplexbot)
+粁 <b>Przedrostek kilo~</b> - tysiąc razy więcej, niż jednostka bazowa (po przedrostku).
 釧 Bransoletki z kolorowych mulin z moich czasów szkolnych.
 轡 Część uprzęgu konia.
 珪 Symbol władzy.
@@ -311,6 +330,8 @@
 鮭 Ryba-klejnot.
 鯖 Niebiesko-zielona ryba.
 鮫 Ryba, która może ostro namieszać ;) .
+豸 komponent
+珊 <b>Przedrostek centy~</b> - sto razy mniej, niż jednostka bazowa (po przedrostku).
 餐 Siedząca na rozkładanym krzesełku I jedząca przy rozkładanym stoliku postać.
 疒 Komponent.
 蕊 Serce kwiatu.
@@ -326,6 +347,7 @@
 箭 Na przedzie leci bambusowa strzała.
 舛 komponent
 賎 Ktoś mocno przekreślony w czyichś oczach.
+糎 <b>Przedrostek centy~</b> - sto razy mniej, niż jednostka bazowa (po przedrostku).
 掻 Drapię się, bo znowu mnie owad ukąsił.
 糟 Gleba towarzyszem dla ryżu.
 詑 Inne słowo.
@@ -359,6 +381,7 @@
 萌 Skiełkowane ziarno zbóż, głównie jęczmienia, bogate w enzymy; podstawowy surowiec w piwowarstwie, a także w produkcji odżywczych ekstraktów słodowych.
 卜 komponent
 湊 Portowa, pełna muzyki tawerna.
+粍 <b>Przedrostek mili~</b> - tysiąc razy mniej, niż jednostka bazowa (po przedrostku).
 薮 Siła krzaków :) .
 鑓 Coś metalowego i wysłanego (w powietrze).
 揖 Splecione palce.
@@ -394,14 +417,16 @@
 彝 Z wątkiem nici.
 彜 Z minutą.
 彑 komponent
-爿 Komponent.
+爿 komponent
 弖 Najmniejsza jednostka mowy rozróżnialna dla użytkowników danego języka.
 弭 Sznurek, tasiemka do wiązania części ubrania.
+彁 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 彿 Pieniądz fiducjarny 📖 wypada blado.\n\n📖 Waluta niemająca oparcia w dobrach materialnych (jak np. kruszce), której wartość opiera się na zaufaniu do emitenta.\n\n(łac. fides – wiara)
 徘 Dwóch wędrujących Hatifnatów.
 忖 Przypuszczanie miary.
 忤 Przez brak dyscypliny spóźnia się na 12:00 (po prawej znak południa).
 悳 Prawość serca.
+忄 Odmiana komponentu.
 怐 Nie może sklecić zdania ze strachu lub głupoty.
 怩 Siostra zakonna wstydzi się za ludzkość.
 怛 Nowy dzień mnie przygnębia.
@@ -419,6 +444,7 @@
 悗 Czyjeś wybaczenie wprawiło kogoś w zmieszanie.
 悒 Przybity, że mieszka na wsi.
 悴 Biedny wychudzony student-absolwent lub żołnierz.
+悽 Smutne serce żony.
 惆 Błędny krąg rozpaczy.
 惘 W sieci niejasności ;) .
 慍 Zły przestępca jak na talerzu.
@@ -447,6 +473,7 @@
 慝 Zły, że nie może sięgnąć chronionych młodych.
 慓 Głosowanie naprędce.
 慵 Zwyczajnie ociężały ;) .
+箏 Rodzaj cytry, zwykle z 13-stoma strunami.\n\nDo gry umieszczana jest poziomo na podłodze - grający klęka lub siada na niskim stołeczku po prawej stronie instrumentu.
 憇 Słodki wypoczynek.
 憊 Serdecznie zmęczon przygotowywaniem zaopatrzenia.
 憑 Poleganie na swym wiernym rumaku.
@@ -455,6 +482,7 @@
 懈 Rozgrzeszenie z lenistwa.
 懆 Dużo na głowie.
 懦 Potrzeba odwagi.
+乚 komponent
 戛 Dwuręczna broń drzewcowa.
 扼 Zapobieganie nieszczęściu.
 抖 Rozchlapująca się woda z potrząsanej chochli do sake.
@@ -465,7 +493,7 @@
 拂 Wymiotło z pieniędzy.
 挌 Trafienie za każdym razem.
 拮 Szczęście jest nieuchronne :) .
-挧 Kanji-widmo
+挧 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 挂 Wiszenie na krawędzi.
 拯 Pomocna dłoń.
 掫 Trzymanie wachty.
@@ -484,19 +512,20 @@
 撼 Poruszanie się z uczuciem.
 擇 Wybieram radość.
 擂 Siekanie siłą grzmotu.
-攴 Komponent.
+攴 komponent
 攸 Zrelaksowany i zadowolony po pomyślnym rozbiciu szałasu w dobrym miejscu.
 斛 Jednostka objętości, ok. 180 litrów.
 斟 Szacowanie wielką chochlą.
 斫 Trafiła siekiera na kamień.
 斷 Poodcinane mniejsze wątki.
+无 komponent
 昃 Blednące słońce.
 旻 Słońce jest ozdobą nieba.
 杳 Korony drzew przesłaniają słońce.
 晞 Suszone na słońcu owoce Grecji.
 晢 Załamujące się światło.
 晰 Przejrzysta analiza.
-暃 Kanji-widmo
+暃 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 暘 Promienie wschodzącego słońca.
 曉 Ogniste światło brzasku.
 暾 Łagodne promienie słońca.
@@ -516,8 +545,9 @@
 桙 Dwuręczna broń drzewcowa.
 档 Półka na książki z roślinką na górze.
 桷 Pochyła belka drewniana, żelbetowa lub stalowa podtrzymująca pokrycie dachu; prostopadła do okapu.
+條 licznik
 梹 Drzewo z rodziny palm, o dużych pierzastych liściach wyrastających ze szczytu pnia, uprawiane w Azji i Malezji (Archip. Malajski).\n\nZ owoców wytwarza się używkę do żucia, z nasion lek na robaki; uprawiana także w szklarniach jako roślina ozdobna.
-椦 Kanji-widmo
+椦 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 棔 Gatunek roślin należący do rodziny bobowatych i podrodziny brezylkowych.
 棕 Gatunek drzewa.
 椶 Gatunek drzewa.
@@ -532,7 +562,7 @@
 槃 Przywieźli drewno na wannę.
 榧 Gatunek drzew z rodziny cisowatych.
 榕 Rodzaj dużych krzewów lub niewielkich drzew liściastych z rodziny morwowatych.
-槞 Kanji-widmo
+槞 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 樛 Zmarszczki po wielokrotnym zginaniu.
 槿 Jest to wspólna nazwa dla różnych gatunków wydających kwiaty roślin, cenionych w różnych częściach świata (w żadnym przypadku nie odnosi się do róż).\n\nW Ameryce Północnej mianem tym określa się **ketmię syryjską** (kwiaty barwy białej, różowej, czerwonej lub fiołkowej), pochodzącą z Chin i Tajwanu. Hodowana od dawna, zwłaszcza na Półwyspie Koreańskim i na terenach dawnej Persji (Starożytnego Iranu). Do Europy przybył z Syrii w XVI wieku n.e.\n\nKetmia syryjska to **narodowy kwiat Korei Południowej** i występuje w jej godle narodowym, gdzie ma również znaczenie symboliczne, ponieważ jego nazwa (Róża Szaronu - Mugunghwa) nawiązuje do słowa mugung oznaczającego **„nieśmiertelność”**.\n\n[źródło 1 »](https://en.wikipedia.org/wiki/Rose_of_Sharon)\n\n[źródło 2 »](https://pl.wikipedia.org/wiki/Ketmia_syryjska)
 樞 Obracająca się piasta.
@@ -550,6 +580,7 @@
 歿 Znów zawinięty w całun.
 殲 Odmiana z czworgiem osób.
 毆 Dużo zgiełku.
+毋 komponent
 毯 Wełniany dywanik jest bardzo ciepły.
 氈 Lubię kontemplować wdzięczność siedząc na wełnianym dywaniku o brzasku.
 汪 Panowanie wody.
@@ -630,9 +661,14 @@
 瑯 Syn klejnotem rodziny.
 珸 Mój ssskarb ;) .
 琿 Violet Evergarden klejnotem armii.
-瑟 Instrument muzyczny.
+瑟 Rodzaj cytry, zwykle z 13-stoma strunami.\n\nDo gry umieszczana jest poziomo na podłodze - grający klęka lub siada na niskim stołeczku po prawej stronie instrumentu.
 瓠 Rodzaj jednorocznych, pnących roślin tropikalnych z rodziny dyniowatych.
+瓩 <b>Przedrostek kilo~</b> - tysiąc razy więcej, niż jednostka bazowa (po przedrostku).
+瓰 <b>Przedrostek decy~</b> - dziesięć razy mniej, niż jednostka bazowa (po przedrostku).
+瓱 <b>Przedrostek mili~</b> - tysiąc razy mniej, niż jednostka bazowa (po przedrostku).
+瓸 <b>Przedrostek hekto~</b> - sto razy więcej, niż jednostka bazowa (po przedrostku).
 甃 O jesiennym fasonie.
+甅 <b>Przedrostek centy~</b> - sto razy mniej, niż jednostka bazowa (po przedrostku).
 甎 Ekskluzywne.
 甞 Wciąż liże coś słodkiego.
 甦 Odnowienie życia.
@@ -661,3 +697,15 @@
 矼 Np. przez rzekę.
 硼 Pierwiastek chemiczny.
 磅 Np. funty szterlingi.
+穃 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
+礻 komponent
+竄 Zbiegające szczury.
+竍 <b>Przedrostek deka~</b> - dziesięć razy więcej, niż jednostka bazowa (po przedrostku).
+竏 <b>Przedrostek kilo~</b> - tysiąc razy więcej, niż jednostka bazowa (po przedrostku).
+竕 <b>Przedrostek decy~</b> - dziesięć razy mniej, niż jednostka bazowa (po przedrostku).
+竓 <b>Przedrostek mili~</b> - tysiąc razy mniej, niż jednostka bazowa (po przedrostku).
+竡 <b>Przedrostek hekto~</b> - sto razy więcej, niż jednostka bazowa (po przedrostku).
+竰 <b>Przedrostek centy~</b> - sto razy mniej, niż jednostka bazowa (po przedrostku).
+筐 król
+筺 klejnot
+籵 <b>Przedrostek deka~</b> - dziesięć razy więcej, niż jednostka bazowa (po przedrostku).

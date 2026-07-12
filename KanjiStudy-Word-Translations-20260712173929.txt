@@ -27,6 +27,7 @@
 1002975 być może (prawd. ok. 30%; uprzejmie)
 1003430 na pewno, z pewnością, niewątpliwie*
 1004500 ta osoba 📖; tędy, w tym kierunku / tutaj
+1004700 wskutek tego
 1004790 odtąd, od teraz
 1004830 te
 1005010 kosz na śmieci
@@ -48,7 +49,7 @@
 1009970 ponieważ; dlatego, że...*
 1012170 przed (określnik czasu)
 1012520 być może, jeśli się nie mylę; jeśli, w przypadku (gdy)
-1012810 w każdym razie, tak czy owak,&nbsp;tak czy siak
+1012810 w każdym razie, tak czy owak, tak czy siak
 1012840 niebezpieczny; kapitalne, zdumiewające; szalony, stuknięty*
 1013100 witamy
 1013110 jak\n\n<center><small>lub</small></center>\nmodlę się (o to), mam nadzieję (że)
@@ -74,6 +75,7 @@
 1091940 Nowy Jork
 1095910 najwierniejszy psiak, jakiego widziała i zapamiętała w sercu Japonia*
 1098580 przystanek autobusowy
+1101660 japońska hazardowa gra automatowa, przypominająca połączenie bilardu i pinballa
 1102740 Paryż
 1103480 piekarnia
 1109290 Filipiny
@@ -107,6 +109,7 @@
 1153890 ukojenie, spokój duszy, ulga
 1154330 ciemny
 1154830 projekt; zlecenie (w kontekście ogłoszeń o pracę)
+1155100 po
 1155120 ponad (np. swoje oczekiwania), powyżej
 1155780 godne pochwały, doskonałe, wspaniałe
 1156480 szacunek dla samego siebie, poczucie własnej wartości, godności
@@ -148,12 +151,15 @@
 1169940 jedzenie i picie
 1170650 chować, skrywać, ukrywać (przed ludzkim wzrokiem), trzymać w tajemnicy
 1171010 prawo (kierunek, strona)
+1171300 wszechświat, kosmos
 1171450 kruk, wrona
 1171770 rodzaj japońskiego płaszcza z długimi rękawami (czasem bez) noszona aby przykryć keikogi albo jogi
 1171810 upierzenie
 1171900 deszcz
 1171910 chmura deszczowa
 1172100 deszczowa pogoda
+1172400 kłamstwo
+1172440 kłamać, powiedzieć kłamstwo
 1172460 kłamca, kłamczuch
 1172610 szczęście, powodzenie, postęp, osiągnięcie, rozwój
 1172660 (prze)nosić, transportować; iść (dobrze), postępować
@@ -192,6 +198,7 @@
 1181720 tradycyjne japońskie nieprzezroczyste drzwi przesuwne*
 1182030 żółty
 1182060 żółtko (漢字: „żółty ktoś”)
+1182330 prażona mąka sojowa
 1182580 najmłodsza 📖, najbardziej tropikalna część Japonii, najbardziej na południu
 1182600 prefektura Okinawa
 1182700 dach
@@ -265,7 +272,7 @@
 1198430 rachunek
 1198550 miejsce pracy 📖
 1198560 pracownik firmy / biurowy
-1198600 przywitanie; lekki ukłon*
+1198600 przywitanie; lekki ukłon 📖
 1198660 miejsce wydarzenia 📖
 1198770 przewodnicząca, przewodniczący
 1199200 odszyfrowywanie, dekodowanie
@@ -307,7 +314,7 @@
 1203650 obcokrajowiec
 1203800 wychodzenie, opuszczanie (domu, biura, itp.)
 1203850 cudzoziemiec (szczególnie z europejskich przodków); pierwotnie outsider, osoba z zewnątrz
-1204260 słówko obcego pochodzenia w japońskim*
+1204260 słówko obcego pochodzenia w japońskim 📖
 1204300 kaszel
 1204350 szkodnik (owad)
 1204580 róg ulicy
@@ -351,6 +358,7 @@
 1214330 prosty, łatwy
 1214840 zwiedzanie, turystyka krajoznawcza
 1215230 pomiędzy
+1215290 wkrótce, niedługo, za chwilę
 1215320 błąd, pomyłka
 1216010 region składający się z Tokio i okolicznych prefektur 📖
 1216170 Korea Południowa
@@ -464,7 +472,7 @@
 1240820 wysilać się, usiłować, starać się
 1240825 być zatrudnionym
 1241250 jednolitość, jednakowość, jednolity, równy
-1241450 japońska harfa - tradycyjny instrument Japonii*
+1241450 japońska harfa - tradycyjny instrument Japonii 📖
 1241490 zakaz palenia
 1241550 zakaz, prohibicja
 1241850 pilne
@@ -497,7 +505,7 @@
 1246740 skarpetki
 1246850 niedźwiedź
 1246880 kasztany japońskie 📖
-1247250 ty (poufale)*
+1247250 ty (poufale) 📖
 1247260 Mówiąc do naszych przyjaciół lub osób od nas młodszych, zamiast 「-san」 do męskich imion możemy dodać 「-kun」.
 1247310 wy (raczej do dzieci)
 1247450 <b>rdzennie japońskie</b> (pochodzące ze starego języka japońskiego) <b>czytanie Kanji</b> 📖
@@ -505,6 +513,7 @@
 1249900 (mój) starszy brat (pokornie, formalnie)
 1249960 rodzeństwo (bracia lub brat, siostra)
 1250090 wzór, typ, formuła. konwencja, tradycja; ustalona sekwencja pozycji i ruchów w sztukach walki; styl (w kabuki, no, itp.) 📖
+1250260 pamiątka 📖
 1250320 formalne, oficjalne
 1250430 przymiotnik
 1250450 przymiotnik odrzeczownikowy*
@@ -515,6 +524,7 @@
 1251000 ród
 1251900 związać, połączyć, zapiąć
 1252090 plan
+1252140 liczenie
 1252330 policjant
 1252390 policja
 1252400 funkcjonariusz policji
@@ -522,7 +532,7 @@
 1252560 lekki
 1253270 wieloryb
 1254730 ostatecznie, tak czy siak
-1254790 ślub; małżeństwo*
+1254790 ślub; małżeństwo 📖
 1254810 ślub, ceremonia ślubna, uroczystości ślubne 📖
 1255430 miesiąc; księżyc
 1255630 oglądanie Księżyca 📖; żółtko w potrawach 📖📖
@@ -547,7 +557,12 @@
 1260230 formy uniżone, pokorne w języku honoryfikatywnym, wyrażające skromność*
 1260490 klucz
 1260720 zdrowy; pełen energii; zdrowie
+1260990 jak wcześniej
+1261080 pierwotnie, początkowo
+1261570 atom
+1262340 tekst oryginalny
 1262880 zjawa
+1263120 zmniejszać się, maleć, ubywać
 1263400 drzwi wejściowe, wejście; przedpokój
 1263650 obecnie (漢字: „teraźniejsze istnienie”)
 1263960 zwrot, wyrażenie
@@ -558,11 +573,17 @@
 1264600 powiedzenie, przysłowie
 1265070 stary
 1265460 spisane w 712 roku przez Ō no Yasumaro na rozkaz cesarzowej Gemmei dzieło, mające stanowić oficjalną historię Japonii 📖
+1265760 starożytność, odległa przeszłość
+1265830 stary staw
+1265850 stare ubranie
 1266440 (przy)wołać, wezwać
 1266470 oddech, oddychanie
 1266650 nazwa użytkownika 📖
 1266840 samotna, odizolowana wyspa (漢字: „osamotniona wyspa”)
 1266970 tradycyjne japońskie drzwi
+1266980 na powietrzu, na zewnątrz
+1267000 drzwi wejściowe
+1267010 głowa domu / rodziny
 1267050 kredens, szafka
 1267280 jezioro
 1267340 lis
@@ -580,6 +601,7 @@
 1269410 za, z tyłu (położenie)
 1270010 młodszy wiekiem lub stażem członek grupy
 1270040 druga połowa, późniejsza połowa
+1270140 posmak
 1270390 (czyjś) mąż
 1270450 tradycyjne japońskie noworoczne potrawy
 1270570 Pan Słońce (język dziecięcy)
@@ -595,6 +617,7 @@
 1272280 ruch (drogowy, kolejowy, itp.), komunikacja
 1272730 kandydat
 1272870 honor(owy), zaszczyt(ny)
+1273200 pytanie Zen do medytacji 📖
 1273270 park
 1273820 wzór matematyczny
 1274450 akredytacja, urzędowe upoważnienie
@@ -620,8 +643,9 @@
 1279590 dyrektor szkoły
 1279990 port, przystań
 1280770 czarna herbata
-1281000 pomysł, myśl 📖
-1281020 zastanawiać się, wnioskować, sądzić*
+1281000 myśl, pomysł 📖
+1281020 zastanawiać się, wnioskować, sądzić 📖
+1281120 archeologia
 1281360 poczta, przesyłka lotnicza
 1281690 wers, wiersz, linia tekstu*
 1282790 padać (o deszczu, śniegu, itp.)
@@ -631,6 +655,7 @@
 1283510 uczeń szkoły średniej
 1283860 szkoła średnia wyższego stopnia*
 1284590 płaszcz przeciwdeszczowy
+1284740 łączna / całkowita suma
 1286220 hymn narodowy
 1286240 zgromadzenie ustawodawcze*
 1286290 flaga narodowa
@@ -665,13 +690,16 @@
 1292960 odtwarzanie
 1293780 niedawne
 1293810 koniec, zakończenie („najbardziej z tyłu”)
+1293850 wspaniały, najlepszy, najwspanialszy
+1294220 beznadziejny, okropny, wstrętny, paskudny
 1294330 (moja) żona
 1294940 licznik wieku ludzi i zwierząt 📖
 1295060 Przepraszam. ; Przykro mi. 📖
-1295070 być przykro, odczuwać niepokój lub poczucie winy z powodu sprawiania komuś kłopotu
+1295070 kończyć się, być dokończonym, zakończonym; być przykro, odczuwać niepokój lub poczucie winy z powodu sprawiania komuś kłopotu
 1295510 szczupły
 1295530 szczegółowy
 1296300 w sytuacji, kiedy, gdy
+1296960 klika, koteria finansowa; rodzinny kartel finansowy, syndykat, konglomerat; bogata osoba
 1296970 portfel
 1297110 wzgórze, wzniesienie, stok
 1297210 kwitnąć
@@ -707,12 +735,12 @@
 1303620 spacer, przechadzka
 1304410 nowatorskie, innowacyjne, oryginalne
 1304680 szkoda
-1304970 praca
+1304970 praca 📖
 1305380 zakończyć, zrobić w całości, całkowicie; zrobić coś nieumyślnie, przypadkiem 📖
 1305950 sposób użycia
 1305990 użyć; skorzystać
 1306200 zastosowanie, użycie
-1306570 plasterki surowej ryby, skorupiaków lub mięczaków
+1306570 plasterki surowej ryby, skorupiaków lub mięczaków 📖
 1307040 4
 1307130 cztery pory roku 📖
 1307180 kwiecień
@@ -727,6 +755,8 @@
 1307850 (własne) dziecko
 1307860 Dzień Dziecka (w Japonii 5 maja)
 1308090 miasto (przyrostek)
+1308305 targowisko, rynek (również w przenośni)
+1309260 przypominać sobie, wspominać
 1309530 myśl
 1309650 palec
 1309670 wskazywać
@@ -764,6 +794,7 @@
 1316140 zegar(ek)
 1316150 sklep z zegarkami
 1316220 czas, godzina
+1316300 epoka, era, wiek, okres
 1316380 następne
 1317170 ucho, słuch
 1317260 kolczyki (漢字: „ucha dekorowanie”)
@@ -896,12 +927,13 @@
 1348430 powieść, nowela, opowiadanie
 1348440 powieściopisarz
 1348460 potok, strumień, strumyk
-1348560 fasola japońska*
+1348560 fasola japońska 📖
 1348870 trochę (formalnie)
 1348910 kilka, trochę, mało
 1349170 chłopiec; gatunek mangi dla chłopców
 1349380 podłoga
 1349400 tradycyjna japońska alkowa*
+1349820 „Era Oświeconego Pokoju” 📖
 1350080 gumka do ścierania
 1350350 strażak
 1350460 pieczone słodkie ziemniaczki
@@ -911,10 +943,10 @@
 1352030 dzwon
 1352090 półprzeźroczyste tradycyjne japońskie drzwi przesuwne 📖
 1352130 na, nad, ponad, powyżej, na górze
-1352290 narastać energicznie, zwiększać 📖
+1352290 narastać energicznie, zwiększać 📖; wchodzić / iść w górę
 1352320 dawać
 1352570 wspinać się
-1352710 na górze i na dole; 1 i 2 tom; 2-częściowy strój*; ocena z 2-częściowego egzaminu
+1352710 na górze i na dole; 1 i 2 tom; 2-częściowy strój 📖; ocena z 2-częściowego egzaminu
 1352980 przyjazd do stolicy
 1353020 niebo na dużej wysokości
 1353080 górny limit
@@ -959,16 +991,18 @@
 1363740 powielanie, imitowanie; zachowanie
 1364360 poważny, pilny
 1364380 północ, środek nocy
-1364670 świątynia shintoistyczna, chram*
+1364670 świątynia shintoistyczna, chram 📖
 1364760 prywatny szintoistyczny ołtarzyk 📖
-1364790 tradycyjna, narodowa, rodzima religia Japonii*
+1364790 tradycyjna, narodowa, rodzima religia Japonii 📖
 1365040 rodzic
 1365230 krewny
 1365410 najlepszy, bliski, serdeczny przyjaciel
+1365520 ciało
 1366060 poruszanie się do przodu (np. pociągu)
 1366410 narodowość
 1366770 człowiek, istota ludzka, rodzaj ludzki
 1367010 popularność 📖
+1367120 lalka, kukiełka, marionetka
 1367300 populacja, ludność
 1367380 stworzone przez człowieka, sztuczne, syntetyczne
 1367560 sztuczna inteligencja
@@ -1009,10 +1043,12 @@
 1376550 ładna pogoda, czyste niebo
 1376640 dokładnie, z pewnością, bez wątpienia; (właśnie) wtedy, w tym momencie
 1376740 poprawna odpowiedź
+1377080 południe (czas)
 1378450 surowe (np. jajka, ryby, itp.)
 1378590 żywa istota, żywe stworzenie
 1378860 życie
 1379380 uczeń / uczennica szkoły podstawowej lub gimnazjum
+1380230 duch, dusza
 1380440 głos
 1380570 aktor(ka) podkładający głos (漢字: „głosu aktor(ka)”)
 1380840 zachód geograficzny
@@ -1028,6 +1064,7 @@
 1382370 dawno temu, dawne czasy; ostatnie: dziesięć lat, dekada
 1382590 mydło
 1382830 ropa naftowa
+1382980 zamiar
 1382990 (na)gromadzić się
 1383060 pokrywa śnieżna
 1383240 czerwony
@@ -1044,6 +1081,7 @@
 1385910 łamać, zginać
 1386060 ustawienia, opcje, preferencje
 1386340 koniec zimy 📖 w tradycyjnym kalendarzu japońskim (3 lub 4 lutego - obchodzone 2 lub 3-ego)\n\nlub\n\nceremonia rozrzucania fasoli\n\nlub\n\nostatni dzień dowolnej pory roku* wg tradycyjnego kalendarza japońskiego
+1386370 teoria
 1386460 objaśnienie, wyjaśnienie, wytłumaczenie, naświetlenie
 1386500 śnieg, opady śniegu
 1386610 Śnieżna Kobieta 📖
@@ -1052,7 +1090,7 @@
 1387240 najpierw
 1387500 w zeszłym miesiącu
 1387870 w zeszłym tygodniu
-1387990 nauczyciel
+1387990 nauczyciel 📖
 1388740 1000 📖
 1389070 siewka (ptak)
 1389780 specjalizacja (uniwersytecka) / kierunek studiów
@@ -1080,9 +1118,11 @@
 1399790 sprzątanie
 1400240 szybka mowa
 1401210 konsultacja, proszenie o radę
+1401220 przytakiwanie 📖
 1401360 sumo
 1401400 okno
 1401820 premier; prezes rady ministrów; szef rządu
+1401970 trawiaste pole
 1402060 plecione japońskie sandały wykonywane ze słomy lub innych włókien roślinnych 📖
 1402240 wodorosty, algi, glony
 1402540 biegać, biec
@@ -1097,6 +1137,7 @@
 1404840 kostka (u nogi)
 1404975 wczesny, szybki
 1405030 wysyłka ekspresowa („prędko przybywa”)
+1405060 prędkościomierz
 1405720 typ (postaci w mandze, anime, itp.)
 1405770 grupa
 1405790 kontynuować
@@ -1106,7 +1147,7 @@
 1406830 wieśniacy, mieszkańcy wsi
 1406840 wójt, sołtys
 1407460 wiele, dużo, mnóstwo
-1407980 chyba, przypuszczalnie, prawdopodobnie
+1407980 „zapewne” / + 「deshou」 / 「darou」 „najbardziej prawdopodobne” 📖
 1408180 gruby
 1408280 japoński bęben
 1408370 słońce
@@ -1198,7 +1239,7 @@
 1422770 japońska ceremonia parzenia i picia herbaty 📖
 1422970 przybyć
 1423000 zakładać, ubierać się, ubrać się, nosić 📖
-1423240 japońskie tradycyjne ubranie
+1423240 japońskie tradycyjne ubranie 📖
 1423280 lądowanie
 1423310 w środku, środek, średni
 1423650 szkoła średnia niższego stopnia*
@@ -1207,7 +1248,7 @@
 1424300 Chińczyk
 1424310 ・ (środkowa kropka) - służy do rozdzielania imion od nazwisk w japońskim*
 1424410 przerwanie, zawieszenie, zatrzymanie, odwołanie (planowanego wydarzenia)
-1424690 średniowiecze
+1424690 średniowiecze 📖
 1425540 neutralność, bezstronność
 1426000 pojednanie, pogodzenie
 1426250 południe (popularnie o porze dnia)
@@ -1230,6 +1271,7 @@
 1429740 lider
 1429750 długi
 1430080 najstarszy, pierwszy syn
+1430230 proszę (daj mi, zrób to dla mnie) 📖
 1430250 ptak
 1430280 brama, prowadząca do świętego obszaru chramów i szintoistycznych miejsc świętych 📖
 1430620 od razu
@@ -1251,6 +1293,8 @@
 1437230 kapać, ściekać; przepełniać świeżością, pięknem itp.
 1437440 umiarkowany
 1437500 zastosowanie, wcielanie w życie
+1437610 filozofia
+1437620 filozof
 1437780 żelazo, stal; kolej (skrót)
 1437960 kolej, pociąg; transport kolejowy
 1438210 niebo(skłon); niebiosa
@@ -1277,6 +1321,7 @@
 1443530 pociąg
 1443840 rozmowa telefoniczna; telefon (skrót)
 1443940 numer telefonu
+1444150 kłamać
 1444680 przechodzić przez
 1444780 wspinaczka górska
 1444810 rejestracja, zapis
@@ -1294,6 +1339,7 @@
 1446090 ferie zimowe
 1446150 sen zimowy 📖
 1446650 (czytanie) Touon 📖
+1447000 porzucić
 1447430 wschodnia Japonia 📖
 1447440 wschód geograficzny
 1447690 stolica i największe miasto Japonii*
@@ -1306,7 +1352,7 @@
 1449280 poprzedzająca Jouyou lista 1850 Kanji zalecanych do powszechnego użytku w czasopismach, dokumentach, itp., opracowana w 1946 r. 📖
 1449530 odpowiedź
 1449910 wisteria (roślina)
-1450030 fasola*, groch; soja
+1450030 fasola 📖, groch; soja
 1450060 mleko sojowe
 1450690 licznik dużych zwierząt (np. koń, krowa, słoń, żyrafa)
 1450870 nad głową
@@ -1351,6 +1397,7 @@
 1461420 drugie piętro
 1461560 luty
 1462000 20
+1462730 dwa razy, dwukrotnie, po raz drugi
 1462900 drugi dzień miesiąca
 1462920 dwukrotnie (mniej / więcej)
 1463480 tętniący życiem, hałaśliwy, gwarny
@@ -1380,7 +1427,7 @@
 1469210 koniec roku
 1469850 zmartwienie, niepokój
 1470070 tradycyjna japońska potrawa przygotowywana ze sfermentowanych ziaren soi
-1470120 jeden z głównych gatunków klasycznego teatru japońskiego*
+1470120 jeden z głównych gatunków klasycznego teatru japońskiego 📖
 1470370 zdolność, umiejętność
 1470620 dom w gospodarstwie rolnym; zagroda
 1470730 wieś rolna
@@ -1436,10 +1483,12 @@
 1484150 sekret, tajemnica
 1484330 zakładać (na głowę)
 1484660 ewakuacja
+1485450 lotnictwo, awiacja
 1485470 samolot
 1485770 ogon, koniec, zbocze u podnóża góry
 1486360 piękny, czysty (serce, przyjaźń, itp.)
 1486440 sztuka piękna
+1486460 galeria sztuki
 1486500 piękna dziewczyna
 1486650 smaczny
 1486670 piękno, upiększanie, piękny wygląd, figura
@@ -1450,7 +1499,7 @@
 1487800 notowanie
 1487810 egzamin pisemny
 1487820 Kanji uproszczone w piśmie odręcznym 📖
-1488000 100*
+1488000 100 📖
 1488090 dom towarowy
 1488250 rolnik, farmer
 1488400 stokrotny, stukrotny; po stokroć*
@@ -1487,8 +1536,10 @@
 1499830 sceneria, widok, krajobraz
 1500100 kąpiel, wanna; łazienka, łaźnia
 1500150 tradycyjna japońska chusta / tobołek 📖
+1500780 odrodzenie, odżycie, przywrócenie
 1500800 ćwiczenie, powtarzanie lekcji
 1500940 ubranie, odzież
+1501110 brzuch
 1501220 pejoratywne określenie seppuku - rzadko stosowane przez współczesnych Japończyków*
 1501320 złożony (np. czasownik)
 1501350 złożony, skomplikowany, zawiły
@@ -1552,7 +1603,7 @@
 1519290 zapracowany, zajęty (o kimś); pracowity (np. dzień)
 1519450 tyran, despota
 1520670 północ geograficzna
-1520810 druga pod względem wielkości wyspa Japonii*
+1520810 druga pod względem wielkości wyspa Japonii 📖
 1520890 Biegun Północny
 1521400 ja (pół- lub nieformalnie; najczęściej używane przez mężczyzn; podkreśla męskość umiarkowanie)
 1522050 prawie nigdy, prawie w ogóle
@@ -1603,6 +1654,7 @@
 1529530 zgubić (coś)
 1529560 bez (czegoś)
 1529660 nie mający żyjących krewnych
+1529860 cisza
 1530510 bezużyteczny
 1530570 bez tytułu / tematu
 1530970 niemożliwe
@@ -1658,13 +1710,14 @@
 1541620 sławny, słynny
 1542160 bawić się, grać
 1542430 urząd, placówka pocztowa
+1542480 kod pocztowy
 1542640 wczorajszy wieczór, zeszłej nocy
 1542730 wieczorny posiłek, kolacja (formalnie)
 1542750 wieczorne, zachodzące słońce
 1542790 pod wieczór, zmierzch 📖
 1543630 prognoza
 1543750 rezerwacja
-1545260 przedszkole*
+1545260 przedszkole 📖
 1545300 duch, zjawa, widmo, upiór; demon, potwór; goblin
 1545770 dzień tygodnia
 1545790 czcigodny, wielmożny, szanowny*
@@ -1685,6 +1738,7 @@
 1547900 przyszły miesiąc
 1548010 następny / przyszły tydzień
 1548220 przyszły rok, w przyszłym roku
+1548370 prosić, błagać
 1548550 spadać
 1549140 jajko
 1549460 korzyść, zysk, pożytek
@@ -1698,6 +1752,7 @@
 1551300 wpaść (na moment), zatrzymywać się
 1551710 stanowisko, punkt widzenia
 1551790 wspaniały
+1552390 jak można by się spodziewać
 1552740 studia za granicą
 1552750 student zagraniczny
 1553120 podróż, wycieczka, wędrówka
@@ -1709,6 +1764,7 @@
 1554310 danie; gotowanie
 1554370 chłodno
 1554430 pies myśliwski, gończy
+1554670 kwant
 1554840 zdolność, umiejętność, sprawność
 1555020 siłacz
 1555300 zieleń (kolor)
@@ -1786,6 +1842,7 @@
 1577300 ujście rzeki
 1577330 ogród kwiatowy
 1577440 zewnętrzna część / strona, na zewnątrz, zewnętrzny
+1577460 żaba
 1577490 przystojny, atrakcyjny, stylowy, dobrze wyglądający 📖
 1577670 okulary
 1577980 być*
@@ -1842,7 +1899,7 @@
 1583370 licznik małych zwierząt lub owadów 📖
 1583460 rysować, szkicować, malować
 1583640 mąż i żona
-1583680 każdy, kto zajmuje się wojaczką*
+1583680 każdy, kto zajmuje się wojaczką 📖
 1584170 północ kraju, północne prowincje
 1584350 co miesiąc
 1584360 co roku
@@ -1881,7 +1938,7 @@
 1589350 myśleć, sądzić
 1589450 japońska sztuka składania papieru
 1589500 wysiadać (np. z samochodu)
-1589590 koniec, zakończenie*
+1589590 koniec, zakończenie 📖
 1589600 (s)kończyć (się)
 1589730 zakupy
 1590090 wiszący zwój, na którym umieszcza się kaligrafię lub obraz
@@ -1923,7 +1980,7 @@
 1596910 ośmiornica
 1596920 potrawa japońska, przygotowywana z ciasta i ośmiornicy
 1597040 stać
-1597110 publiczne, oficjalne stanowisko*
+1597110 publiczne, oficjalne stanowisko 📖
 1597150 papierosy
 1597170 zwinięty omlet; jajko sadzone
 1597350 stopniowo
@@ -1937,6 +1994,7 @@
 1598550 wybrać się, wychodzić, wyruszać, wyjechać 📖
 1598680 czasami 📖
 1598750 starsza osoba
+1598890 wskoczyć do wody
 1599120 transakcja, interes, biznes
 1599165 podejmować, zajmować się
 1599200 Niemcy 📖
@@ -2023,6 +2081,7 @@
 1620900 łuk
 1621920 największe słodkowodne jezioro Japonii 📖
 1623450 ryżowe ciastko lub placek - nadziewane dżemem z fasoli
+1623500 wielkie szczęście
 1625410 szintoistyczny bóg wojny i opiekun Japonii 📖
 1628490 tradycyjna noworoczna ozdoba z mochi*
 1629070 lampart
@@ -2054,6 +2113,7 @@
 1684900 muzyka klasyczna
 1690520 słabe matcha 📖; jasny brąz
 1691940 dekorowanie świątyni i bramy liną shimenawa na Nowy Rok
+1692100 giełda papierów wartościowych
 1694160 wschód słońca widziany ze szczytu wysokiej góry
 1698090 odzież zimowa, zimowe ubrania
 1698710 wózek ręczny; taczka
@@ -2085,8 +2145,10 @@
 1798890 pierwszy usłyszany śpiew / świergot w nowym roku
 1799510 szintoistyczny rytuał przełamywania mochi*
 1802210 obraz / malarstwo Zen
+1803440 zbieranie / zrywanie kwiatów
 1804190 śnieżny krajobraz (漢字: „srebrny świat”)
 1806020 almanach słówek sezonowych 📖 haiku
+1810560 fizyka kwantowa
 1811920 rysownik mangi
 1812070 oczarowanie, fascynacja; zabawność, rozrywkowość, przyjemność
 1814040 trzy minuty
@@ -2122,6 +2184,7 @@
 1980170 (po)wrócić do początku
 1981920 przybycie, nadejście (honoryfikatywnie)
 1982670 nieprzyjemne, niemiłe, niepokojące, frustrujące, denerwujące; odpychające, obrzydliwe, wstrętne; złe samopoczucie, źle się czuć
+1982920 Szczęśliwego Nowego Roku! (skrót)
 1983730 (jasno)brązowy
 1985310 cztery osoby
 2005860 jeszcze raz, ponownie
@@ -2179,6 +2242,7 @@
 2120120 język tagalski
 2120160 egocentryzm
 2123250 jeszcze raz, ponownie
+2131950 psy i koty; coś trywialnego, bezwartościowego
 2132980 mały sklep ze słodyczami, sklep z cukierkami za grosze
 2136180 mały, malutki
 2137720 (ah) tak?
@@ -2208,6 +2272,7 @@
 2183440 bardzo, wyjątkowo, niezwykle (potocznie)
 2184260 narty / narciarstwo wodne
 2185990 gotowana i potem podsmażana z warzywami wieprzowina 📖
+2194700 mochi posypane słodzoną mąką sojową
 2199620 zielona żabka (drzewna)
 2219590 poprzedni(o)
 2220420 8000
@@ -2215,7 +2280,9 @@
 2222580 starsza siostra (poufale)
 2225040 pierwszy dzień miesiąca
 2227570 pełny ekran
+2232980 pośród tego; w tym miejscu
 2244790 synkretyzm szintoizmu i buddyzmu w Japonii 📖
+2245190 żebrak
 2247570 doktryna, wg której japońskie bóstwa, to w rzeczywistości wcielenia Buddy i jego naśladowców 📖
 2256340 zażyłość, bliskość, bliska relacja, życzliwość
 2257740 duch artefaktu*
@@ -2241,7 +2308,7 @@
 2453920 po tym
 2521770 region obejmujący Kioto, Osakę, Kobe oraz okoliczne prefektury 📖
 2527600 zaczynać pisać
-2528530 (późna) kolacja
+2528530 (późna) kolacja 📖
 2534830 czekoladki podarowane mężczyźnie w Walentynki z prawdziwego uczucia
 2542450 następnie
 2551680 podlewać
@@ -2249,6 +2316,7 @@
 2569340 wiosenny świt
 2578150 słupek, pręcik (kwiatu)
 2583500 dron
+2591710 każda / którakolwiek osoba
 2596010 pójść na herbatę (kolokwializm)
 2606610 zamieć śnieżna
 2620300 średnia temperatura
@@ -2256,9 +2324,9 @@
 2626030 słodka pasta lub dżem z białej fasoli
 2639740 opłata (np. drogowa, czy za przejście)
 2659710 wcześnie, rychło, szybko, prędko, niezwłocznie, natychmiast
-2686360 rozmazanie, nieostrość; efekt rozmycia tła w fotografii*
+2686360 rozmazanie, nieostrość; efekt rozmycia tła w fotografii 📖
 2690730 utworzony z rzeczownika czasownik -suru*
-2701230 choroba (przyrostek)
+2701230 choroba (przyrostek) 📖
 2710850 droga publiczna
 2716980 japońskie słowo zbudowane z elementów pochodzących z innych języków
 2724310 ile (dużych zwierząt)?
@@ -2270,8 +2338,10 @@
 2783450 buddyjska świątynia w świątyni shintoistycznej 📖
 2796700 japońskie słodycze spożywane z koicha
 2805730 gruboziarnista słodka czerwona fasolowa pasta
+2812120 mądry, madrosc, przenikliwość, bystrość, mędrzec, filozof
+2815550 osoba (w określonym zawodzie) 📖
 2825902 grilowane plastry korzenia lotosu, bakłażanu z nadzieniem (najczęściej z mielonym mięsem)
-2826498 Nowy Rok
+2826498 Nowy Rok 📖
 2826514 Jaki kolor? / Jakiego koloru...?
 2826528 przedrostek honoryfikatywny lub modestywny*
 2826868 duża sztuczna wyspa w Zatoce Tokijskiej*
@@ -2282,6 +2352,7 @@
 2836220 ostrzeżenie awaryjne, specjalne
 2838589 zbyt ciężko pracować, za bardzo się starać, zmuszać się
 2839013 era panowania cesarza Japonii Naruhito 📖
+2840760 piąta klasa podstawówki / jej uczeń
 2842390 bardzo oficjalne; zwykle bardziej formalne niż 「watashi」
 2844680 taniec masowy, w dużej grupie
 2845088 Yamaguchi
@@ -2315,3 +2386,4 @@
 5001664 Księżniczka Kaguya*
 5229259 świątynia zen w Kioto - 3-piętrowa pagoda ze spiczastym dachem*
 5295347 Narodowy Instytut Języka Japońskiego i Lingwistyki
+5458335 najstarszy chiński słownik, który uchował się z dawnych czasów 📖

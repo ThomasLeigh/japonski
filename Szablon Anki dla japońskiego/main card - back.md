@@ -185,7 +185,7 @@ if ($('#tyl').text().includes('-no')) {
   }
 }
 
-if ($('#tyl').text().includes('chikara') || $('#tyl').text().includes('karate')) {
+if ($('#tyl').text().includes('chikara') || $('#tyl').text().includes('karate') || $('#tyl').text().includes('karasu')) {
 } else {
 if ($('.Kanji').text().includes('から')) {
   $('#SideNotes').append('<li><strong>Partykuła 「-kara」</strong><br /><strong>„od” / „po” / „z”</strong> (skądś, z czegoś)<br /><br />Często poprzedzane jest formą nieoficjalną.<br /><br />To takie <strong>„bo”</strong> z emocją i bezpośredniością. Jest bardziej bezpośrednie, mocne i subiektywne, <strong>często używane w mowie potocznej</strong>. Można powiedzieć, że wyraża przyczynę z punktu widzenia mówiącego. <sup><a href="https://t.me/askplexbot">źródło »</a></sup></li>');

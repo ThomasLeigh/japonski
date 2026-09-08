@@ -63,6 +63,7 @@
 酪 Mleczarz dostarczył mleko pod drzwi.
 噪 Dużo krzykliwych ust nad lasem.
 崗 Zakotwiczone w ziemi.
+討 Wymierzona Kara.
 掠 Obrabowanie stolicy.
 擅 Woli wstawać gdy słońce jest wysoko na niebie, niż o brzasku.
 扶 Pomocna dłoń męża.
@@ -70,6 +71,7 @@
 画 Pędzel zanurzony w wiadrze z farbą.
 疂 licznik
 旬 <b>Przedrostek deka~</b> - dziesięć razy więcej, niż jednostka bazowa (po przedrostku).
+罅 Czy <b>tygrys</b> przejdzie przez dziurę<b>???</b>
 斤 komponent
 弗 Czy 「弗」 zawsze oznaczało dolara?\n\nOtóż - przynajmniej wg sztucznej inteligencji (https://t.me/askplexbot) - okazuje się, że nie: pierwej w Chinach (w starochińskim) znak ów oznaczał „nie” lub „zaprzeczenie” (etymologia z okresu oracle bone script, gdzie łączy się elementy „nie” ze „strzałą” symbolizującą brak lub odmowę).\n\nW XIX wieku, w kontekście kontaktów handlowych z Zachodem oraz podobieństwa dotychczasowej wymowy tego znaku (fú) do wymowy franka (waluta; frāngkè) Chińczycy zaczęli używać 「弗」 również w znaczeniu tejże waluty.\n\nNa początku XX wieku w Republice Chińskiej postąpiono krok dalej i rozszerzono znaczenie o „dolara” (choć zdaje się to już niemal niezwiązane z fonetyką, a co najwyżej podobieństwem kształtu).
 樗 Gatunek drzewa.
@@ -78,18 +80,21 @@
 瞽 Bębenki pełnią większą role.
 稼 Tak wysokie, że stać mnie na haute couture.
 隶 komponent
+嫐 Moje audycje o nauce tych znaków:\n\nProza życia:\n女 - kobieta\n男 - mężczyzna\n姦 - przyjaciółki i „przyjaciółka”\n嬲 - nieśmiała w opresji\n嫐 - uwodzony przystojniak\n娚 - kompletnie nietrafiony związek\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/proza-zycia.html">audycja tutaj »</a>\n\n\nStowarzyszenie Zbuszonych:\n女 - kobieta\n男 - mężczyzna\n娚 - kompletnie nietrafiona para\n嬲 - piętno przeszłości sabotuje misję\n嫐 - a jego była wyrywa nowego wespół z koleżanką\n姦 - Stowarzyszenie Zbuszonych ^^" (「部首」 / 「bushu」 - komponent (rdzeń, pierwiastek) Kanji)\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/historie-rodem-z-kanji-stowarzyszenie.html">audycja tutaj »</a>
 疊 licznik
 癶 komponent
 甕 Z leciwym ptakiem.
 魁 Lucyfer „Gwiazda Zaranna”
 陽 Miejsce nasłonecznione promieniami słońca.
 琢 Szmatka do polerowania klejnotu.
+笈 Bambusowy stelaż lub skrzynia noszone na plecach przez wędrownych mnichów, ascetów i uczonych w dawnej Japonii, mogący pełnić rolę przenośnego regału na zwoje, księgi.\n\nŹródło: Gemini AI
 陣 Camping (obóz) samochodowy.
 峽 Pomiędzy górami.
 祥 Uzdolniona owca ^.^
 来 To Kanji zestawia się z rzeczownikami, aby pokazać, że będą miały miejsce w przyszłości.
 訟 Prokurator Mu.
 妊 Dziewiąty miesiąc.
+縣 System prefektur.
 路 Ścieżka spadającego kamienia.
 軟 Miękka tapicerka samochodowa.
 甲 Część cholewki obuwia okrywająca stopę, przyszyta do podeszwy.
@@ -159,6 +164,7 @@
 巾 komponent
 琴 Rodzaj cytry, zwykle z 13-stoma strunami.\n\nDo gry umieszczana jest poziomo na podłodze - grający klęka lub siada na niskim stołeczku po prawej stronie instrumentu.
 靴 Buty na zmianę.
+軒 licznik
 碁 Rozgrywana przez dwóch graczy czarnymi i białymi kamieniami na kwadratowej tablicy, przy czym celem gry jest blokada kamieni przeciwnika (otoczeniu swoimi pionami jak największego terytorium na planszy).\n\nWywodzi się od starochińskiej gry sprzed 4 tys. lat, uznawana za narodową grę japońską (ostateczne zasady ustalono ok. VIII w. w Japonii).
 洪 Wylewająca się woda z baseniku.
 綱 Wygląda jak lina kotwiczna.
@@ -213,6 +219,7 @@
 躍 Indiański taniec z pióropuszem.
 悠 Szałas rozstawiony z sercem jest trwały.
 融 Topienie robaka ;) .
+雷 Piorun strzelający w pole.
 濫 Nadmiar na talerzu.
 糧 Duża ilość ryżu.
 郎 licznik
@@ -222,8 +229,11 @@
 穐 Kolory jesieni, to też kolory żółwia.
 円 Współczesna uproszczona forma 圓 (z Jinmeiyou).
 気 Nowa postać.
+女 Moje audycje o nauce tych znaków:\n\nProza życia:\n女 - kobieta\n男 - mężczyzna\n姦 - przyjaciółki i „przyjaciółka”\n嬲 - nieśmiała w opresji\n嫐 - uwodzony przystojniak\n娚 - kompletnie nietrafiony związek\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/proza-zycia.html">audycja tutaj »</a>\n\n\nStowarzyszenie Zbuszonych:\n女 - kobieta\n男 - mężczyzna\n娚 - kompletnie nietrafiona para\n嬲 - piętno przeszłości sabotuje misję\n嫐 - a jego była wyrywa nowego wespół z koleżanką\n姦 - Stowarzyszenie Zbuszonych ^^" (「部首」 / 「bushu」 - komponent (rdzeń, pierwiastek) Kanji)\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/historie-rodem-z-kanji-stowarzyszenie.html">audycja tutaj »</a>
+男 Moje audycje o nauce tych znaków:\n\nProza życia:\n女 - kobieta\n男 - mężczyzna\n姦 - przyjaciółki i „przyjaciółka”\n嬲 - nieśmiała w opresji\n嫐 - uwodzony przystojniak\n娚 - kompletnie nietrafiony związek\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/proza-zycia.html">audycja tutaj »</a>\n\n\nStowarzyszenie Zbuszonych:\n女 - kobieta\n男 - mężczyzna\n娚 - kompletnie nietrafiona para\n嬲 - piętno przeszłości sabotuje misję\n嫐 - a jego była wyrywa nowego wespół z koleżanką\n姦 - Stowarzyszenie Zbuszonych ^^" (「部首」 / 「bushu」 - komponent (rdzeń, pierwiastek) Kanji)\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/historie-rodem-z-kanji-stowarzyszenie.html">audycja tutaj »</a>
 線 Biała woda.
 工 komponent
+度 licznik
 昭 Błyszczący w świetle słońca miecz na postumencie.
 植 W solidnej doniczce.
 深 Wodorosty głęboko pod taflą wody z powierzchniowymi glonami.
@@ -240,6 +250,7 @@
 課 Owoc pracy pisarza. Licznik.
 燵 Osiąganie ciepła.
 掏 Ukraść puszkę.
+繞 Powrót z daleka.
 喧 Krzyczy chwaląc się, że składa samochód w garażu :) .
 餃 Tradycyjne chińskie pierożki.
 嘘 Nieprawda z czyichś ust.
@@ -288,7 +299,9 @@
 姆 Kobieta karmiąca piersią obce dziecko.
 姑 Stereotypową teściową niektórzy woleliby obcować w urnie ;) .
 姙 Prawy komponent oznacza dziewiąty miesiąc :) .
+姦 Moje audycje o nauce tych znaków:\n\nProza życia:\n女 - kobieta\n男 - mężczyzna\n姦 - przyjaciółki i „przyjaciółka”\n嬲 - nieśmiała w opresji\n嫐 - uwodzony przystojniak\n娚 - kompletnie nietrafiony związek\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/proza-zycia.html">audycja tutaj »</a>\n\n\nStowarzyszenie Zbuszonych:\n女 - kobieta\n男 - mężczyzna\n娚 - kompletnie nietrafiona para\n嬲 - piętno przeszłości sabotuje misję\n嫐 - a jego była wyrywa nowego wespół z koleżanką\n姦 - Stowarzyszenie Zbuszonych ^^" (「部首」 / 「bushu」 - komponent (rdzeń, pierwiastek) Kanji)\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/historie-rodem-z-kanji-stowarzyszenie.html">audycja tutaj »</a>
 姨 Młodość bywa dzika (prawy komponent) ;) .
+娚 Moje audycje o nauce tych znaków:\n\nProza życia:\n女 - kobieta\n男 - mężczyzna\n姦 - przyjaciółki i „przyjaciółka”\n嬲 - nieśmiała w opresji\n嫐 - uwodzony przystojniak\n娚 - kompletnie nietrafiony związek\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/proza-zycia.html">audycja tutaj »</a>\n\n\nStowarzyszenie Zbuszonych:\n女 - kobieta\n男 - mężczyzna\n娚 - kompletnie nietrafiona para\n嬲 - piętno przeszłości sabotuje misję\n嫐 - a jego była wyrywa nowego wespół z koleżanką\n姦 - Stowarzyszenie Zbuszonych ^^" (「部首」 / 「bushu」 - komponent (rdzeń, pierwiastek) Kanji)\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/historie-rodem-z-kanji-stowarzyszenie.html">audycja tutaj »</a>
 婢 Kobieta podrzędna (prawy komponent).
 婪 Ktoś zza drzew podgląda kobietę z zazdrością.
 媚 Kobieta unosząca zalotnie brwi (prawy komponent).
@@ -299,6 +312,7 @@
 嬪 Ważna figura (prawy komponent) w życiu mężczyzny.
 嬬 Kobieta dla osób w potrzebie (prawy komponent).
 嬰 Znak chromatyczny w notacji muzycznej.
+嬲 Moje audycje o nauce tych znaków:\n\nProza życia:\n女 - kobieta\n男 - mężczyzna\n姦 - przyjaciółki i „przyjaciółka”\n嬲 - nieśmiała w opresji\n嫐 - uwodzony przystojniak\n娚 - kompletnie nietrafiony związek\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/proza-zycia.html">audycja tutaj »</a>\n\n\nStowarzyszenie Zbuszonych:\n女 - kobieta\n男 - mężczyzna\n娚 - kompletnie nietrafiona para\n嬲 - piętno przeszłości sabotuje misję\n嫐 - a jego była wyrywa nowego wespół z koleżanką\n姦 - Stowarzyszenie Zbuszonych ^^" (「部首」 / 「bushu」 - komponent (rdzeń, pierwiastek) Kanji)\n\n<a href="https://jaktamjaponski.blogspot.com/2026/03/historie-rodem-z-kanji-stowarzyszenie.html">audycja tutaj »</a>
 孀 Kobieta, której zmroziło serce (prawy komponent).
 孥 Kobieta, ponadto (prawy komponent) z dzieckiem.
 孺 Dziecko jest zwykle istotą bardziej w potrzebie (prawy komponent).
@@ -585,6 +599,7 @@
 椦 „Kanji-widmo”.\n\nNa bazie etymologii pojęcia: w anglojęzycznych słownikach japońskiego określane bywają, jako “phantom Kanji”, pochodzą jednakowoż od “ghost characters”, które to pochodzą od “ghost words” (termin ukuty przez brytyjskiego profesora). “Ghost” i “phantom” posiadają wspólne w języku polskim znaczenie „widmo”, które zdaje się dobrze pasować do tego, co w istocie określane jest tym mianem (czy to Kanji, czy słowa tak naprawdę nieistniejące, a powstałe poprzez mylną interpretację znaków/słów błędnie zapisanych - jako wiarygodne, i przeto wykorzystywane dalej, infekując tym samym leksykę danego języka).\n\nZjawisko jest analogiczne do jego fonetycznego odpowiednika: zwyczajowych czytań Kanji (Kan’youon / 慣用音) - czytań on’yomi, które z powodu wcześniejszych błędów czy przekręceń nie są prawidłowe, ale ze względu na usus językowy zostały uznane za dopuszczalne.\n\n\nŹródła:\n\n<a href="https://en.wikipedia.org/wiki/Ghost_characters">1</a>, <a href="https://en.wikipedia.org/wiki/Ghost_word">2</a>
 棔 Gatunek roślin należący do rodziny bobowatych i podrodziny brezylkowych.
 棕 Gatunek drzewa.
+㓁 komponent
 椶 Gatunek drzewa.
 棗 Ciernisty (sub)tropikalny krzew lub drzewko, o skórzastych liściach, żółtawozielonych kwiatach i jadalnych, pożywnych owocach, rosnące w górzystych okolicach płd.-wsch. Europy, płd.-wsch. Azji, uprawa w Chinach i na Płw. Indyjskim; owoc tej rośliny.
 椪 Miasto położone w zachodnich Indiach w stanie Maharashtra.
@@ -694,6 +709,7 @@
 猴 Udaje markiza.
 猾 Zagarnia dla siebie nawet szczątki.
 獏 Duży roślinożerny ssak o krótkiej sierści, z nosem i wargą przekształconymi w niewielką ruchliwą trąbę do chwytania, żyjący w tropikalnej dżungli Ameryki Płd. i Azji Płd.
+珈 Przydaje wdzięku.
 琅 Dobry kamień.
 瑯 Syn klejnotem rodziny.
 珸 Mój ssskarb ;) .
@@ -782,4 +798,14 @@
 緜 Tkanina rodowa.
 綰 <b>Urzędnik</b> często oddający się biurokracyjnej ekwilibrystyce.
 緘 Wszędzie taka sama.
+縅 Budząca grozę, majestatyczna zbroja.
 鴒 Rodzaj ptaków z rodziny pliszkowatych.
+縡 Oddech zasadą kierującą życiem.
+縒 Niezgodność zaburzająca balans.
+縟 Piękne ozdoby wprawiły w zawstydzenie.
+縵 Piękna nić.
+纒 Nosić czarny krawat.
+罌 Dzbanek na muszelki.
+罐 Tylko po lewej stronie.
+网 komponent
+罕 Mieszanie się siecią między ptaki.

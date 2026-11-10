@@ -177,7 +177,7 @@ if ($('#tyl').text().includes('-ni')) {
 if ($('#przod').text().includes('gdyż można')) {
 } else {
 if ($('#tyl').text().includes('-no')) {
-  $('#SideNotes').append('<li><strong>Partykuła 「-no」</strong><br />Oznacza , że <strong>coś przynależy do czegoś</strong> (do czego jest przyklejona).<br /><br /><strong>W języku nieformalnym</strong> często wieńczy pytania, wyrażając emocje lub pragnienia.</li>');
+  $('#SideNotes').append('<li><strong>Partykuła 「-no」</strong><br />Oznacza , że <strong>coś przynależy do czegoś</strong> (do czego jest przyklejona - dawniej rolę tą pełniło つ).<br /><br /><strong>W języku nieformalnym</strong> często wieńczy pytania, lub wyraża emocje lub pragnienia.</li>');
   }
 }
 

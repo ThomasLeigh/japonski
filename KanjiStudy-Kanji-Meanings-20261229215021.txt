@@ -20,13 +20,13 @@
 丘 wzgórze, pagórek, wzniesienie
 丙 trzecia klasa; trzeci (kalendarzowy znak)
 丞 pomoc
-両 obaj, oboje, dwaj, dwie; stara japońska moneta, dawna jednostka monetarna; licznik wagonów (np. pociągowych)
+両 obaj, oboje, dwaj, dwie; stara japońska moneta, dawna jednostka monetarna; wagony (np. pociągowe - 🧮)
 並 wiersz / rząd, uszeregowanie; i, poza, oprócz, jak również, oraz, zarówno; ocenianie; (rywal)izowanie, porównywanie; równy, jednakowy, taki sam
 丨 numer jeden; linia; kij (🧩)
 个 licznik artykułów; jednostka, osobnik, indywiduum
 中 środek, średni, przeciętny, pomiędzy, wewnątrz; podczas
 丰 obfity (wzrost trawy), bujny, liczny, hojny, szczodry; gruba twarz
-丱 Kanji podobne do kaktusa saguaro 📖; włosy w kształcie rogów; młody; czuły, delikatny
+丱 „saguaro” 📖; włosy w kształcie rogów; młody; czuły, delikatny
 串 szpikulec; rożen
 丶 kropka 🧩
 丸 okrągły, zaokrąglanie, pełny (księżyc); doskonałość, perfekcja; tabletka, pigułka; zwijanie; uwodzenie, kuszenie; usprawiedliwianie
@@ -78,7 +78,7 @@
 亡 nieboszczyk, zmarły; umieranie
 亢 dobry, świetny, doskonały nastrój
 交 mieszanie, łączenie; stowarzyszenie, towarzystwo, związek; przychodzenie i odchodzenie
-亥 znak na świnię; godzina 21-23; dwunasty znak w chińskim zodiaku
+亥 świnia; godzina 21-23; 12-sty znak w chińskim zodiaku
 亦 znowu, także, również
 亨 przechodzić / przejeżdżanie przez; iść gładko
 享 lubić, czerpanie przyjemności, cieszenie się; dostawanie, otrzymywanie, przyjmowanie; branie; odbieranie (telefonu); łapanie
@@ -109,7 +109,7 @@
 仙 pustelnik, czarodziej, guślarz; cent
 仞 sążeń 📖
 仟 1000
-代 zamiennik, substytut, zamienianie, przerabianie, konwertowanie, zastępowanie; okres, czas, epoka, wiek, licznik dekad, epok, wieków, itp., pokolenie, generacja; opłata
+代 zamiennik, substytut, zamienianie, przerabianie, konwertowanie, zastępowanie; okres, czas, epoka, wiek, dekada, epoka, wiek, itp. (🧮), pokolenie, generacja; opłata
 令 rozkaz, prawa, polecenie, dekret; dobry
 以 za pomocą; ponieważ, z powodu, z racji, z uwagi na; w porównaniu z
 仭 sążeń 📖
@@ -329,16 +329,17 @@
 兢 staranny, dbały 💡, ostrożny, uważny, dyskretny, rozsądny
 入 wchodzenie, wkładanie
 全 cały, całość, całkowity, całkowicie, kompletny, pełny
-兩 stara japońska moneta 💡; obaj, oboje, (oby)dwa; licznik pojazdów
+兩 stara japońska moneta 💡; obaj, oboje, (oby)dwa; pojazdy (🧮 )
 兪 odpowiedź pozytywna, twierdząca; zrelaksowany, rozluźniony; łatwo
 八 8
 公 publiczny, oficjalny; książę; urzędnik, rządowy
 六 6
 兮 posiłkowe słowo na euforię lub emfazę
 共 razem, obaj, oboje, dwoje, wszyscy, i, z; ani; podobny; jednakowy
+关 przejście graniczne; (po)bliskie; relacja, związek
 兵 żołnierz(e), szeregowy, oddziały, wojsko, armia; walka, wojna; strategia, taktyka
 其 ten, tamten, tamto
-具 narzędzie, przyrząd; sposób, środek, środki; składnik, element; licznik zbroji, kombinezonów, zestawów mebli
+具 narzędzie, przyrząd; sposób, środek, środki; składnik, element; zbroje (🧮), kombinezonów, zestawów mebli
 典 kodeks, prawo, reguła, księga; ceremonia, uroczystość
 兼 jednocześnie, równocześnie, i, oraz; najpierw, przedtem, uprzednio, z wyprzedzeniem, z góry, zawczasu
 冀 mieć nadzieję 💡, życzenie; prowincja Hebei
@@ -347,7 +348,7 @@
 円 koło, okrągły; jen 📖
 冉 czerwony; orzechowy, brązowy
 冊 tom (książki), wolumen, książka (🧮)
-册 licznik książek; tom 💡, wolumen
+册 książki (🧮); tom 💡, wolumen
 再 znowu, jeszcze raz, drugi raz, powtórnie; dwa razy, dwukrotnie
 冏 jasny, pogodny 🌞, świetlany; bystry
 冐 ryzyko; odważny, dzielny, mężny; stawianie czoła, przeciwstawianie się; atak choroby; uszkodzenie, szkoda, uszczerbek; bezcześcić, profanowanie; przyjmowanie nazwiska
@@ -373,7 +374,7 @@
 冲 otwarte morze; wzniesienie się wysoko w kierunku nieba
 决 postanowienie, (z)decydowanie, rozstrzygnięcie, określanie, sądzenie, osądzanie, ocenianie
 冴 czysty, niezmącony; zimny, chłodny; zręczny
-况 jeszcze więcej, jeszcze mniej 💡
+况 jeszcze więcej / mniej 💡
 冶 roztapianie, topienie, wytapianie, rozpuszczanie
 冷 zimno, zimny, chłód, chłodny
 冽 zimny, chłodny
@@ -385,7 +386,7 @@
 凌 znieść 💡; (prze)trwanie, pomaganie komuś wybrnąć, zażegnanie; przeciwstawianie się, postępowanie wbrew; uraz, obraza; przewyższanie, przekraczanie
 凍 zamarzanie, zamrażanie, chłodzenie, krzepnięcie, zastyganie
 凖 odpowiedni do, proporcjonalny do; dostosowanie, dopasowanie; imitowanie, naśladowanie
-凛 chłodny, chłodno, zimny, zimno, surowy, srogi
+凛 chłodne, zimne, surowe, srogie
 凜 zimny, chłodny, surowy, wymagający, rygorystyczny
 凝 krzepnienie, zastyganie, zamarzanie, zesztywnienie, zdrętwienie; być wchłoniętym / pochłoniętym
 几 stół 💡 (🧩), jego obudowa; wietrzny
@@ -558,7 +559,7 @@
 卦 wróżenie, wróżba, przepowiednia
 卩 pieczęć (🧩)
 卮 duży kielich 💡; trafny, właściwy, stosowny, odpowiedni
-卯 znak dla królika albo zająca; czwarty znak w chińskim horoskopie; 5-7 godzina rano, wschód
+卯 królik / zając; 4-ty znak w chińskim horoskopie; 5-7 godzina rano, wschód
 印 pieczątka, pieczęć, symbol, znak towarowy; odcisk, ślad, dowód, dowody, pamiątka; Indie
 危 niebezpieczny; strach, lęk; niespokojny, zaniepokojony
 即 natychmiast, od razu; mianowicie; taki jaki jest; zgadzanie się; przystosowywanie / dostosowanie się
@@ -569,7 +570,7 @@
 卻 zamiast (tego), w zamian; wprost / wręcz przeciwnie; raczej
 卿 ty; pan; sekretarz / minister (stanu)
 厂 dzika gęś; ścieżka przy urwisku (🧩)
-厄 nieszczęśliwy, pechowy, niepowodzenie, pech, nieszczęście, katastrofa
+厄 nieszczęśliwe, nieszczęście, pech(owe), niepowodzenie, katastrofa
 厖 duży, wielki; mieszanka, mieszanie, miksowanie
 厘 rin, ⅒ sen, ⅒ bu
 厚 gruby, ciężki, obfity; uprzejmy, dobry, życzliwy, miły, serdeczny; bezczelny
@@ -637,8 +638,9 @@
 向 tam, po tamtej / drugiej stronie; (s)konfrontowanie; bycie zwróconym, przeciwstawianie się; mieć tendencję do, zbliżanie się do
 君 pan, władca; ty; przyrostek dodawany do męskich imion
 吝 skąpy, chciwy, chytry, oszczędny
+吞 (po)łykanie, absorbowanie, wchłanianie, pochłanianie, anektowanie
 吟 rymowanie, wersyfikowanie, recytowanie, śpiewanie
-吠 szczekanie, wycie, ryk, warczenie; krzyczenie
+吠 szczekanie 🐶, wycie, ryk, warczenie; krzyczenie
 否 negowanie, nie, odmawianie, odrzucanie, zaprzeczanie
 吩 wydawanie rozkazu; kiełkowanie, wschodzenie młodego pędu
 含 zawieranie, włączanie, wliczanie; trzymanie w ustach; mieć na myśli; branie pod uwagę; rozumienie; pielęgnowanie
@@ -815,7 +817,7 @@
 嚔 kichanie, kichnięcie
 嚠 czysty dźwięk
 嚢 sakiewka, torebka, torba
-嚥 łyk, łykanie, połykanie, przełykanie
+嚥 łyk, (po/prze)łykanie
 嚮 przewodnik, kierowanie, wskazywanie, skłanianie się do; łaska, przysługa, przychylność, uznanie
 嚴 surowość, srogość, sztywność, nieugiętość, nieustępliwość
 嚶 świergot, świergotanie, ćwierkanie, ptaki śpiewające razem
@@ -906,6 +908,7 @@
 埠 nadbrzeże, przystań 💡
 埣 jałowa ziemia 💡
 埴 glina 💡
+埶 sztuka, kunszt, zręczność, umiejętność
 執 chwytanie, łapanie; branie do serca 💡
 培 hodowanie, wychowywanie, pielęgnowanie, opiekowanie się, uprawianie ziemi
 基 podstawa, podstawy, fundament(y); pierwiastek; licznik maszyn
@@ -981,7 +984,7 @@
 壤 gleba, ziemia, grunt; piasek gliniasty, glina; bogaty
 壥 piękna rezydencja; sklep 👻
 士 mężczyzna; uczony; samuraj (🧩)
-壬 dziewiąty kalendarzowy znak
+壬 9-ty kalendarzowy znak
 壮 zdrowy, silny, krzepki, rosły, mocny, męskość; dobrobyt, pomyślność
 壯 duży, wielki, ogromny; silny, krzepki; nazwa plemienia
 声 głos, śpiew (ptaka)
@@ -996,11 +999,12 @@
 夂 późny, spóźniony, opóźniony; zima 🧩
 変 niezwykły, niespotykany; dziwny; zmiana
 夊 zima (🧩)
+复 powrót, powtórka, powracanie, powtórzenie; wielokrotnie, kilkakrotnie
 夏 lato
 夐 odległy, daleki, oddalony
 夕 wieczór
 外 (na) zewnątrz
-夘 znak na zająca lub królika, czwarty znak w chińskim zodiaku; 5-7 godzina rano, wschód
+夘 zając / królik, 4-ty znak w chińskim zodiaku; 5-7 godzina rano, wschód
 夙 wcześnie: rano / w życiu; dawno temu
 多 dużo, wiele; często
 夛 dużo, wiele; więcej niż, ponad
@@ -1012,7 +1016,7 @@
 太 okrągły, gruby, pulchny, puszysty
 夫 mąż, małżonek, mężczyzna
 夬 decydowanie, rozstrzyganie, ustalanie, określanie; rękawica łucznika
-夭 wczesna, rychła śmierć;klęska, katastrofa, nieszczęście
+夭 wczesna, rychła śmierć; klęska, katastrofa, nieszczęście
 央 centrum, środek
 失 strata, tracenie, gubienie; błąd, wada, niekorzyść
 夲 szybko: postępować, rozwijać się; wrócić i iść do przodu; źródło, początek, pochodzenie
@@ -1199,7 +1203,7 @@
 寂 samotność; cicho, spokojnie; łagodny, dojrzały; śmierć mnicha
 寃 krzywda, niesprawiedliwość; błędny, niewłaściwy
 寄 zbliżanie się, przybliżanie się; zbieranie, gromadzenie; wysyłanie, przekazywanie
-寅 znak tygrysa; godzina 3-5 rano; trzeci znak w chińskim zodiaku
+寅 tygrys; godzina 3-5 rano; 3-ci znak w chińskim zodiaku
 密 dyskrecja, tajemnica; gęstość; staranność, szczegółowość, drobiazgowość, ostrożność
 寇 bandyta, rozbójnik; złodziej; wróg, nieprzyjaciel, przeciwnik; najeżdżanie, atakowanie
 寉 żuraw (ptak)
@@ -1378,7 +1382,7 @@
 差 różnica, rozróżnienie, odmiana, wariacja, niezgodność, rozbieżność; równowaga, balans
 己 (własne) ja, ego, jaźń, osobowość
 已 zatrzymywanie; poprzednio, przedtem, już, dawno temu
-巳 znak na węża; godzina 9-11 (rano); szósty znak w chińskim zodiaku
+巳 wąż; godzina 9-11 (rano); 6-sty znak w chińskim zodiaku
 巴 kształt przecinka
 巵 duża czara 💡; trafny, właściwy, pasujący, odpowiedni
 巷 rozstaj dróg, rozwidlenie drogi; teatr, scena, arena
@@ -1485,7 +1489,7 @@
 建 budowa, konstrukcja, budowanie, wznoszenie
 廻 wokół, dookoła, w koło; obwód, okrąg; obracanie się, krążenie, obejście; omijanie mecz, gra
 廼 w innych słowach; ty; partykuła dzierżawcza
-廾 20; litera H
+廾 20; „H”
 廿 20
 弁 zawór; płatek (kwiatu); warkocz; mowa, dialekt; dyskryminacja; odróżnianie, odróżnienie; pozbywanie się (czegoś); stożkowa czapka
 弃 odrzucanie, porzucanie, opuszczanie, wyrzucanie, pozbywanie się
@@ -1541,7 +1545,7 @@
 彭 nabrzmienie; dźwięk bębna
 彰 jawny, oczywisty, wyraźny, jasny
 影 cień, sylwetka, zarys; złudzenie, urojenie, fantom
-彳 zatrzymanie, zaprzestanie; ociąganie się, zwlekanie; idący mężczyzna (komponent)
+彳 zatrzymanie, zaprzestanie; ociąganie się, zwlekanie; idący mężczyzna (🧩)
 彷 błądzenie, wałęsanie się, wędrowanie
 役 obowiązek; wojna, walka, bitwa, kampania, służba; urząd, pozycja, rola
 彼 on, tamten, to
@@ -1798,7 +1802,7 @@
 戈 halabarda, broń, uzbrojenie; festiwalowy wózek, platforma; dzida z frędzlami (🧩)
 戉 wojownik; broń, uzbrojenie; okrutny, brutalny; Ainu
 戊 piąty znak w kalendarzu 💡
-戌 znak na psa; godzina 7-9 wieczorem; jedenasty znak w chińskim zodiaku
+戌 pies; godzina 7-9 wieczorem; 11-sty znak w chińskim zodiaku
 戍 ochrona, zabezpieczenie, protekcja
 戎 wojownik, bojownik, wojak, żołnierz, walczący; broń, oręż; barbarzyńca, Ainu
 成 zmienianie się, przemienianie się, stawanie się; upływanie, (prze)mijanie; osiąganie
@@ -1810,6 +1814,7 @@
 戛 halabarda 📖
 戞 kopia, lanca; dotknięcie lub lekkie uderzenie
 戟 halabarda, oręż, broń, uzbrojenie
+戠 miecz; glina garncarska; zbieranie, gromadzić
 戡 zwycięstwo, wiktoria
 戦 wojna, bitwa; gra, mecz
 截 ucinanie, odcinanie, przecinanie
@@ -2178,6 +2183,7 @@
 晋 rozwój, postęp, posuwanie się naprzód
 晏 późny, cichy, spokojny, zachód słońca
 晒 wybielacz, oczyszczanie; eksponowanie, odsłanianie, odkrywanie; powietrze
+晚 noc, wieczór, późno
 晝 światło dzienne, pora dzienna, dzień
 晞 suszenie, wystawianie na słońce 💡
 晟 czysty, jasny, wyraźny, przejrzysty
@@ -2256,7 +2262,7 @@
 朦 ciemny 💡, przyćmiony, niejasny
 朧 mglistość, niejasność; rozmarzenie, melancholia; przygnębienie, ponurość, smutek
 木 drzewo, drewno
-未 (jeszcze) nie, zaprzeczenie (prefiks); dotychczas, do tej pory, wciąż, nadal, nawet teraz; znak barana, ósmy znak w chińskim zodiaku; godzina 1-3 (w nocy) 
+未 (jeszcze) nie, zaprzeczenie (prefiks); dotychczas, do tej pory, wciąż, nadal, nawet teraz; baran, ósmy znak w chińskim zodiaku; godzina 1-3 (w nocy) 
 末 koniec, zamknięcie, koniuszek, czubek; proszek; potomność, przyszłe pokolenia
 本 książka; obecny; główny; podstawa, źródło, pochodzenie; prawda, rzeczywistość; podłużne przedmioty (🧮)
 札 etykietka, metka, tabliczka; papierowe pieniądze
@@ -2279,7 +2285,7 @@
 杓 chochla, łyżka wazowa; nabieranie
 杖 laska do chodzenia / podpierania się
 杙 pal, słup(ek)
-杜 las, gaj, zagajnik
+杜 las 💡, gaj, zagajnik
 杞 wierzba rzeczna
 束 paczka, zawiniątko, plik, wiązka, pęk,ryza, wiązanie w wiązkę; rządzenie, kierowanie, zarządzanie, kontrolowanie, nadzorowanie
 杠 dźwignia, lewarek, łom; drążek, drąg, kij, tyczka; noszenie na ramionach
@@ -2514,6 +2520,7 @@
 榿 olsza, olcha 📖
 槁 usychanie (o roślinach)
 槃 wanna, balia 💡
+槇 gałązka; chińska czarna sosna
 槊 halabarda 📖
 構 postawa, postura, budowa ciała, sylwetka; przyjmowanie postawy, nastawienie, stanowisko; budowla, budowanie, konstruowanie
 槌 młot(ek), pobijak
@@ -2630,7 +2637,7 @@
 歔 płacz, płakanie
 歙 spotkanie, spotykanie się, zebrać się; odkładanie, odstawianie; sklep
 歛 napinanie, naprężanie; zaciskanie, ściskanie
-歟 partykuła pytania
+歟 znacznik pytania
 歡 radość, uciecha, zachwyt, przyjemność, rozkosz
 止 stop, zatrzymywanie, hamowanie
 正 poprawny, właściwy, słuszny, prawidłowy, sprawiedliwy, prawy
@@ -2643,7 +2650,7 @@
 歴 program nauczania; kontynuacja; upływ czasu
 歷 mieć miejsce, zdarzenie / odbywanie się; przeszłość, historia
 歸 powrót do domu 💡, przybywanie / przyjeżdżanie / (do)prowadzenie do; skutkowanie, spowodowanie
-歹 naga kość; zły, błędny, nieprawidłowy, niewłaściwy; śmierć (komponent)
+歹 naga kość; zły, błędny, nieprawidłowy, niewłaściwy; śmierć (🧩)
 死 śmierć, umieranie
 歿 umieranie 💡
 殀 umieranie młodo
@@ -3145,7 +3152,7 @@
 牌 etykieta, metka, szyld, medal; płytki do mahjong
 牒 metka, etykieta; genealogia, rodowód; kolisty, okrągły
 牘 list 💡
-牙 kieł, cios
+牙 kieł (🧩), cios
 牛 krowa
 牝 żeński, kobiecy
 牟 źrenica (oka); muu (dźwięk wydawany przez krowy)
@@ -3169,7 +3176,7 @@
 犧 ofiara, poświęcenie
 犬 pies
 犭 pies (🧩)
-犯 przestępstwo, zbrodnia, grzech, wykroczenie
+犯 przestępstwo, zbrodnia 💡, grzech, wykroczenie 
 犲 wilk; okrutny, srogi, bezlitosny, podły, nikczemny, niegodziwy
 状 status quo, okoliczności, warunki; forma, wygląd
 犹 stan, kondycja, warunek
@@ -3273,6 +3280,7 @@
 瑟 ogromne / wielkie koto 📖
 瑠 lazuryt, lapis lazuli
 瑣 mały, drobny, niewielki; łańcuch, łańcuszek
+瑤 (prze)piękne (niczym klejnot), wspaniałe, ładne
 瑩 czysty, jasny, wyraźny, przejrzysty
 瑪 agat, onyks
 瑯 drogocenny / szlachetny kamień 💡
@@ -3327,7 +3335,7 @@
 田 pole ryżowe
 由 dlaczego?, przyczyna, powód
 甲 zbroja, pancerz; wysoki (głos); klasa A, pierwsza klasa; dawny, były; przyszwa 📖; skorupa
-申 mieć zaszczyt / honor; znak na małpę; godzina 15-17; dziewiąty znak w chińskim zodiaku
+申 mieć zaszczyt / honor; małpa; godzina 15-17; 9-ty znak w chińskim zodiaku
 男 mężczyzna 💡
 甸 region wokół cesarskiej stolicy, peryferie, obrzeża miasta
 町 miasto; wieś, wioska; przecznica, ulica
@@ -3341,6 +3349,7 @@
 界 świat; granica
 畍 koło, okrąg, świat
 畏 strach, lęk; królewski, majestatyczny; uprzejmie, łaskawie, wytwornie; bycie bojaźliwym, lękliwym
+畐 na~/wy~/zapełnianie; zwój / rolka materiału
 畑 farma, gospodarstwo rolne, pole, plantacja, ogród; swoja specjalność
 畔 brzeg, miedza, wał (między polami ryżowymi)
 留 zatrzymywanie, zamykanie
@@ -3370,7 +3379,7 @@
 疇 przed)tem), poprzednio; kompan, towarzysz; ten sam rodzaj
 疉 powtarzanie, powtórka, powtarzalny, duplikat, kopia
 疊 maty tatami (🧮); zagięcie, zginanie, fałd(a); zamykanie, zamknięcie, pozbycie się
-疋 głowa; licznik zwierząt
+疋 głowa; zwierzę (🧮)
 疎 zrażanie, odstręczanie; szorstki, chropowaty; zaniedbywanie; unikanie, wystrzeganie się; wyobcowanie; penetrowanie
 疏 przejeżdżanie / przechodzenie przez; notatka, zapisek, komentarz; separacja, oziębienie stosunków; rzadkość, nieliczność; zaniedbywanie; przenikanie, penetrowanie
 疑 wątpliwość, nieufność, brak zaufania, bycie podejrzliwym
@@ -3431,7 +3440,7 @@
 癆 wysypka; ból; osłabienie, wycieńczenie
 癇 rozgoryczony; gorący temperament, porywczy, wybuchowy, drażliwy, rozdrażniony, nerwowy
 癈 przewlekła choroba; stanie się kalekim
-癌 nowotwór, rak/(owe) zło
+癌 nowotwór, rak(owe) zło
 癒 leczenie, lek(arstwo); branie odwetu, odpłacanie, zemsta, rewanż
 癖 manieryzm, (zły) nawyk, (złe) przyzwyczajenie; cecha; wina, błąd; dziwactwo, perwersja
 癘 choroba zakaźna; trąd
@@ -3667,6 +3676,7 @@
 禪 Buddyzm Zen, medytacja w milczeniu
 禮 społeczny zwyczaj, obrzęd, rytuał, ceremonia; maniery, uprzejmość, grzeczność
 禰 rodowa świątynia
+禱 modlitwa, modlenie się, błaganie, proszenie
 禳 wypędzanie, przepędzanie, odganianie, odstraszanie
 禸 trop; stworzenie z ogonem 🧩
 禹 imię / nazwisko chińskiego cesarza
@@ -3772,6 +3782,7 @@
 竚 stop, zatrzymywanie, zwlekanie, ociąganie się
 竜 smok; cesarski
 竝 uszeregowanie, bycie w szeregu; rywal, konkurent; równy, jednakowy, taki sam
+竟 koniec, w końcu, ostatecznie
 章 odznaka, znaczek; rozdział; kompozycja, konstrukcja, projektowanie; wiersz
 竡 hektolitr 📖
 竢 czekanie na / aż; tak szybko jak
@@ -3879,6 +3890,7 @@
 簓 bambusowa trzepaczka
 簔 słomkowy płaszcz przeciwdeszczowy
 簗 śluza, jaz, tama; pułapka na ryby
+簞 mały bambusowy koszyk służący do przetrzymywania
 簟 rodzaj bambusa; okrągłe bambusowe pudełko na jedzenie
 簡 prostota, zwięzłość
 簣 kosz do noszenia ziemi
@@ -3887,7 +3899,7 @@
 簫 fletnia Pana, flet
 簷 okap dachu
 簸 wiać, wachlowanie, dmuchanie, wachlarz
-簽 etykieta, podpis 📖, sygnatura
+簽 etykieta, podpis 💡, sygnatura
 簾 bambusowe: osłonka, zasłonka, odgrodzenie, parawan; rotangowa zasłona
 簿 rejestr, lista, księga rekordów
 籀 styl kaligrafii
@@ -4068,6 +4080,7 @@
 縊 duszenie
 縋 uczepienie / uchwycenie / trzymanie się, przyleganie; zależenie od
 縒 skręt, skręcenie, zwrot, obrót, skrzywienie 💡
+縕 stara bawełna; splątane konopie; plątanina jedwabiu, postrzępiony jedwab; niejasne, niewyraźne; zmieszany, zdezorientowany, zagubiony
 縛 powstrzymywanie, związanie, areszt(owanie)
 縞 pas, pasek, pręga 💡
 縟 dekoracja, ozdoba 💡
@@ -4099,10 +4112,12 @@
 繚 (za~na~)kładanie na, założenie, noszenie; skręcenie / odwrócenie się
 繝 metoda farbowania / barwienia
 繞 okrążanie, otaczanie; powrót 💡
+繡 (haft)owanie, wyszywanie, dzierganie, ozdoba
 繦 sznurek z monetami; dziecięcy pas obi; pielucha, pieluszka
 繧 metoda farbowania / barwienia
 繩 lina, sznur
 繪 rysowanie, malowanie; rysunek, szkic
+繫 przymocowanie, dołączanie, przywiązanie, (po)łączenie, (z)jednoczenie
 繭 kokon
 繰 nakręcanie, nawijanie, wijący się, szpula, zwój; obracanie się, kręcenie się, wirowanie; przewrócenie strony; patrzenie w górę; wspominanie, odnoszenie się do
 繹 wyciąganie, wyrywanie, wydobywanie
@@ -4192,8 +4207,10 @@
 翳 trzymanie wysoko
 翹 doskonałość, perfekcja, znakomitość
 翻 fala, falowanie; powiewanie; odwracanie, zmienianie (np. opinii, przekonań)
+翼 skrzydło, flanka, samolot 💡
 耀 blask, połysk, świecenie, lśnienie, migotanie
 老 stary człowiek, starość, postarzenie się, zestarzenie się
+耂 odmiana jednego z komponentów
 考 rozważanie, (prze)myślenie, zastanawianie się
 耄 starość, starczość, zgrzybiałość, otępienie
 者 osoba, ktoś
@@ -4208,6 +4225,7 @@
 耙 motyka, grabie, pazurki
 耜 pług
 耡 pług, łopata, szpadel, rydel
+耦 pług bok przy boku; zespół dwóch
 耨 motyka
 耳 ucho
 耶 znak (za)pytania, pytajnik
@@ -4381,7 +4399,7 @@
 舗 sklep; brukowanie
 舘 rezydencja, willa, pałac, duży budynek
 舛 taniec (🧩)
-舜 rodzaj porannej chwały; róża Sharon; malwa
+舜 rodzaj porannej chwały; róża Sharon 📖; malwa
 舞 taniec, śmiganie, kręcenie się; koło
 舟 łódź, statek
 舩 łódź, łódka, statek, okręt 💡
@@ -4535,6 +4553,7 @@
 萃 kolekcjonowanie, zbieranie, gromadzenie 💡
 萄 winorośl, dzikie winogrono
 萇 rodzaj rośliny
+萊 komosa, lebioda, chwast, zielsko; odłóg, ugór, nieużytek, pole leżące obłogiem
 萋 bujny wzrost; piękne, śliczne 💡
 萌 pokazywanie objaw; młody pęd, kiełek, pąk, pączek; słód 📖
 萍 pływające rośliny 💡
@@ -4544,9 +4563,9 @@
 萢 bagno, moczary, mokradło, trzęsawisko, tereny / obszar podmokły; używane w nazwach własnych
 萩 lespedeza (rodzaj kwiatu)
 萪 rodzaj wisterii / glicyny (roślina)
-萬 10 000
+萬 10 000 🐒
 萱 miskant (roślina)
-萵 sałata
+萵 sałata 💡
 萸 oliwnik; rzeczne drzewo imbirowe
 萼 kielich (kwiatu) 💡
 落 spadek, upadek; upuszczanie, zrzucanie, opadanie 💡; wieś, wioska, osada
@@ -4559,7 +4578,7 @@
 葢 pokryw(k)a, przykrywka, wieczko, klapka, nakrycie
 董 poprawny, prawidłowy, właściwy
 葦 trzcina, sitowie, pałka wodna (roślina)
-葩 kwiat, płatek
+葩 kwiat 💮, płatek
 葫 czosnek 🧄
 葬 pochówek, chowanie / grzebanie zmarłego; odkładanie, odłożenie
 葭 trzcina
@@ -4578,117 +4597,239 @@
 蒙 ignorancja, niewiedza, nieświadomość, ciemność; dostawanie, otrzymywanie, przyjmowanie; Mongolia
 蒜 czosnek
 蒟 dziwidło Riviera 📖
+蒡 łopian 📖
+蒦 mierzyć, liczyć, obliczać, kalkulować
 蒭 cięcie / koszenie trawy; siano, pasza
 蒲 sitowie, pałka wodna (roślina)
 蒸 para (wodna), parowanie; ciepło, upał, gorąco; duszny, parny; pachnący stęchlizną, stęchły; wzniecanie
 蒹 rodzaj trzciny
+蒻 rodzaj wodnej rośliny
 蒼 niebieski; blady
 蒿 bylica (roślina)
+蓁 gęsty rozrost roślin 💡, gąszcz, gęstwina, zarośla
 蓄 gromadzenie, zbieranie, akumulowanie, magazynowanie, przechowywanie, zapas
-蓊 łodyga kwiatu; energiczny / mocny wzrost
+蓆 (słomiana) mata 💡
+蓊 łodyga kwiatu; energiczny 💡 / mocny wzrost
 蓋 przykrycie, nakrycie, okrycie; pokrywka 💡, klapka, wieko, wieczko
 蓍 dereń / krwawnik (roślina); łodyga używana do wróżenia
+蓐 łóżko 💡
 蓑 słomiany płaszcz przeciwdeszczowy
+蓖 rącznik pospolity 📖
 蓙 mat, mata
+蓚 znak używany wyłącznie w złożeniach
 蓬 szałwia lekarska, piołun, bylica (roślina)
 蓮 lotos
+蓴 rodzaj wodnej rośliny
+蓼 luksusowa trawa 💡; rdest (roślina)
+蓿 koniczyn(k)a; lekarz, medyk
 蔀 kratowa okiennica
 蔆 kotewka, orzech wodny
 蔑 ignorowanie, zaniedbywanie; ośmieszenie, wyśmiewanie, szydzenie, gardzenie, pogardzanie
 蔓 winorośl; wąs (rośliny pnącej); pięknie rosnąć, bujny; wpływ, oddziaływanie; połączenie, związek, koneksje; rozkładanie, rozłożenie, rozciągnięcie; potężny, wpływowy
+蔔 rzodkiew japońska / daikon / wielka
+蔕 kielich kwiatu; łodyga
+蔗 trzcina cukrowa
+蔘 bujny wzrost trawy
 蔚 gęsty rozrost roślin
+蔟 gromadzenie, zbieranie razem 💡
+蔡 rodzaj żółwia używanego do wróżenia
+蔣 nazwisko; Hydropyrum latifalium 📖
 蔦 winorośl, bluszcz, pnącze
+蔬 warzywa, zielenina
 蔭 cień
 蔵 magazyn, schowek; ukrywanie; hodowanie; własny, mieć, posiadanie
 蔽 przykrycie, nakrycie, okrycie, osłonka, płaszcz; cień; wywracanie do góry dnem, wywrócenie, przewracanie; być zrujnowanym, zniszczonym
+蕀 rodzaj kwiatu
+蕁 rodzaj trawy
 蕃 luksusowy wzrost
+蕈 grzyb, muchomor
 蕉 banan
 蕊 słupek, pręcik (kwiatu) 💡
+蕋 słupek, pręcik 📖
 蕎 gryka
+蕕 cuchnąca trawa 💡
 蕗 lepiężnik (japoński) 📖
+蕘 drewno opałowe
 蕚 kielich (np. kwiatu), kieliszek, kubek, filiżanka
 蕨 orlica (roślina)
 蕩 topienie, roztapianie, rozpuszczanie; bycie zaczarowanym, oczarowanym, zachwyconym, urzeczony, ujęty, zaczarowany
 蕪 rzepa
+蕭 chwast, zielsko, bylica pospolita; samotny; cisza, spokój
+蕷 (słodki) ziemniak, kartofel
+蕾 pąk, pączek 📖
+薀 usypywanie, układanie w stos, odkładanie, magazynowanie, przechowywanie, składowanie; rogatek (roślina)
 薄 rozcieńczanie, rozwadnianie; cienki, blady; słaby; słaba herbata; trawa pampasowa;  kortaderia
 薇 jadalna paproć
+薈 bujna roślinność
+薊 oset
+薐 szpinak
+薑 imbir
 薔 rdest ostrogorzki
 薗 ogród, farma
 薙 położenie trupem, wykoszenie (przeciwnika)
+薛 rodzaj bylicy (roślina)
+薜 rodzaj winorośli / pnącza	
+薤 cebulka dymka / szalotka
 薦 rekomendowanie, polecenie; zachęcanie, proponowanie, oferowanie, rada; mata
+薨 umieranie
 薩 zbawienie, odkupienie; Budda
 薪 paliwo, drewno opałowe, podpałka
 薫 pachnieć, rozsiewanie przyjemnej woni, aromatyczny, wonny, pachnący; palenie tytoniu
 薬 lek(arstwo); chemiczny; szkliwo; proch strzelniczy; korzyść, pożytek, benefit
 薮 gąszcz, gęstwina, zarośla; gaj, zagajnik; krzak 💡; podszycie / podszyt (w lesie)
 薯 ziemniak, kartofel
+薹 owocnia, torebka nasienna
+薺 kotewka / orzech wodny (roślina); zapora
 藁 słoma
+藉 dywan; pożyczanie; przepraszanie; rozkładanie
 藍 indygo
+藏 chowanie, ukrywanie; posiadanie, mieć
+藐 lekceważenie, bagatelizowanie; odległy, dalekie; piękne, wspaniałe, śliczne
+藕 lotos, jego korzeń; maranta trzcinowa (gatunek rośliny)
+藜 komosa 📖; komosa biała / lebioda; dziki szpinak
+藝 sztuka, rzemiosło; przedstawienie, występ, spektakl, aktorstwo; podstęp, sztuczka, trik, wyczyn
 藤 wisteria, glicyna, słodlin (roślina)
+藥 (lek)arstwo, substancja chemiczna; glazura, emalia; proch strzelniczy; korzyść, pożytek
 藩 klan; ogrodzenie, ogrodzone miejsce
+藪 gąszcz, zarośla, gęstwina, krzak, podszycie / podszyt (w lesie); gaj, zagajnik
 藷 ziemniak, kartofel
+藹 kwitnienie, rozkwitanie, kwitnący, rozkwitający, kwiecisty, bujny, obfity; harmonizowanie; pełen wdzięku / gracji, wytworny, wyrafinowany, szlachetny
+藺 sitowie używane do mat tatami; nazwisko
 藻 wodorosty, rzęsa wodna
+藾 rodzaj bylicy; ukrywanie, skrywanie, zasłonięcie
+蘂 słupek, pręcik 📖
+蘆 trzcina, pęd
 蘇 być reanimowanym / wskrzeszanym, odrodzony, przywrócony do życia; ziele należące do rodzaju Perilla; shiso
+蘊 usyp(yw)anie, układanie w stos, nagromadzenie, nawarstwianie się
+蘋 rzęsa wodna
+蘓 być zmartwychwstałym, wskrzeszonym, wskrzeszanie, przywracanie do życia
 蘖 kiełek, młody pęd
 蘗 pień; pęd, kiełek
+蘚 mech
+蘢 smocza trawa
 蘭 orchidea, storczyk; Holandia
 蘯 targanie, miotanie, kołysanie, bujanie, huśtanie
+蘰 nazwisko
+蘿 bluszcz
 虍 tygrys 🧩
 虎 tygrys; pijak
 虐 tyranizowanie, uciskanie, męczenie
+虔 respekt, podziw, poważanie, szacunek
 處 miejsce, lokalizacja; departament, (wy)dział
 虚 pustka, nicość; nieprzygotowanie, brak gotowości; pęknięcie, szczelina; nieprawda
 虜 jeniec, niewolnik, więzień; barbarzyńca, niski epitet na wroga
 虞 strach, lęk, obawa, niepokój; oczekiwanie, wymaganie; namysł
+號 znak, symbol, sygnał; numer, liczba
+虧 zmniejszanie się / zanikanie księżyca
 虫 owad, robak; charakter, temperament
+虱 wszy, robactwo
 虹 tęcza
 虻 bąk; mucha końska
 蚊 komar
+蚋 komar, moskit, mucha piaskowa
+蚌 małż
+蚓 dżdżownica
 蚕 larwa jedwabnika
+蚣 stonoga; konik polny
 蚤 pchła
+蚩 głupiec, głupek, błazen, robienie głupka z
+蚪 kijanka
+蚫 uchowiec / ucho morskie (rodzaj skorupiaka); suszona ryba; nazwisko
+蚯 dżdżownica
+蚰 dwuparce,  krocionogi, stonogi
+蚶 skorupa mięczaka
+蛄 turkuć, piewik, cykada
+蛆 robak, dżdżownica, larwa, czerw, pędrak, glista
 蛇 wąż, żmija; nałogowy pijak / alkoholik
+蛉 ważka
 蛋 barbarzyńca; jajko
 蛍 świetlik, robaczek świętojański
 蛎 ostryga
+蛔 robaki jelitowe
 蛙 żaba
 蛛 pająk
+蛞 rodzaj ślimaka
+蛟 smok
 蛤 małż
+蛩 świerszcz
+蛬 świerszcz
 蛭 pijawka
 蛮 barbarzyńca
+蛯 krewetka
 蛸 ośmiornica
+蛹 poczwarka, kokon
+蛻 zrzucanie skóry, linienie
 蛾 ćma, mól
+蜀 zielona gąsienica; Syczuan
 蜂 pszczoła, osa, szerszeń
+蜃 małża
+蜆 małża słodkowodna
+蜈 stonoga
+蜉 rodzaj mrówki; jętka
+蜊 rodzaj małży
+蜍 ropucha
+蜑 jajo, jajko
+蜒 zwój, kręta linia, serpentyna
 蜘 pająk
+蜚 chrząszcz, żuk, karaluch, karakan
 蜜 miód, nektar, melasa
+蜥 jaszczurka
+蜩 cykada o czystym tonie
+蜴 jaszczurka
+蜷 jadalny rzeczny ślimak
+蜻 ważka
+蜿 kręte, wijące się
 蝉 cykada
 蝋 wosk
+蝌 kijanka
+蝎 skorpion
+蝓 ślimak
 蝕 zaćmienie, okultacja; bycie uszkodzonym, wadliwym
+蝟 jeż
+蝠 nietoperz
 蝦 krewetka; homar
+蝮 żmija
 蝶 motyl
+蝸 ślimak
 蝿 mucha
 融 rozpuszczanie, roztapianie, topienie 💡
+螳 modliszka
 螺 mały, jadalny, spiralny słodkowodny mięczak
+蟒 boa dusiciel, pyton
+蟲 robak, owad, pluskwa, insekt; temperament, usposobienie
 蟹 krab
 蟻 mrówka
+蠍 skorpion
+蠖 miernikowiec (rodzaj motyla)
+蠣 ostryga
+蠧 robaczywe, spróchniałe, stoczone przez korniki
+蠹 ćma, owady, które zjadają skrzepy
 血 krew
 行 iść, jechanie, podróż; przeprowadzanie, realizowanie, robienie, czynienie, wykonywanie; linia (w tekście), wiersz; bank
 衍 przepełnienie, przelewanie, nadmiar
+衒 pokazywanie, demonstrowanie, popisywanie się, udawanie, stwarzanie pozorów
 術 sztuka, technika, umiejętności, sposoby, środki; podstęp, trik, magia; zasoby
 街 bulwar, ulica, centrum miasta
 衛 obrona, bronienie, zabezpieczenie
 衝 kolidowanie; impet, siła; autostrada; opozycja (astronomia); pchanie, naciskanie, pchnięcie, dźgnięcie, (prze)kłucie, przebicie
+衞 obrona
 衡 spokój, opanowanie, równowaga; miernik, waga
 衣 strój, ubranie, ubiór, odzież
 衤 ubranie (🧩), odzież, ubiór, strój
 表 powierzchnia; tabela, diagram, wykres
 衰 zanik, słabnięcie, osłabienie, zmniejszanie
+衵 codzienne ubranie, bielizna
 衷 najskrytszy, najgłębszy; serce, rozum, wnętrze
-衿 kołnierz, kołnierzyk; klapa (np. od marynarki, płaszcza)
+衽 kołnierz(yk), klin, wstawka
+衿 kołnierz(yk); klapa (np. od marynarki, płaszcza)
 袈 szorstki kamlot 📖
 袋 worek, sakiewka, torba
 袖 rękaw; skrzydło (budynku), dobudówka, rozbudowa
+袙 opaska wojownika
+袞 cesarskie szaty
 袢 letnie kimono, krótkie ubranie
 被 powłoka, przykrycie, okrycie, welon, zasłona; wisieć nad, wnoszenie, unoszenie się nad; schronienie; mieć na sobie, noszenie, zakładanie; być naświetlony (film); otrzymywanie
+袱 opakowanie z tkaniny, materiał owijający
 袴 tradycyjne męskie formalne spodnie
 袷 na podszewce (kimono)
 裁 krawiec, wycinanie (wzoru); sędzia, sądzenie; postanowienie, decyzja
@@ -4696,35 +4837,57 @@
 装 strój, ubiór, przebranie; udawanie
 裏 tył, tylna część; wśród, pośród, pomiędzy, w, wewnątrz; odwrócony; dłoń; podeszwa, podszewka; zła strona
 裕 obfity, bogaty, żyzny, płodny
+裘 odzież skórzana
 補 dodatek, uzupełnienie 💡; naprawianie, bonifikowanie, rekompensowanie; asystent, pomocnik, uczeń
 裟 buddyjska komża
 裡 odwrotność; wewnątrz, wewnętrzna część dłoni; podeszwa stopy; tył, tylna część; podszewka; zła strona
+裲 starożytna suknia / szata
 裳 spódnica
 裸 nagi, nago(ść), nagie ciało, goły, odkryty, na pół / częściowo ubrany
+裹 owinięcie, zawinięcie, zapakowanie, przykrycie, nakrycie, okrycie, ukrywanie, skrywanie, chowanie
 製 wyprodukowane w, produkcja, produkowanie
 裾 mankiet, brzeg ubrania; podstawa góry
 複 duplikat, kopia; podwójny, wielokrotny; złożony
 褌 przepaska na biodra, nabiodrnik
 褐 brąz(owy); wełniane kimono
 褒 (po)chwała, chwalenie, wychwalanie, wynoszenie, sławienie
+褓 pielucha, pieluszka
+褝 cienkie kimono, bielizna
+褥 poduszka, materac, pościel
+褪 przebarwienie, odbarwienie, bladnięcie
+褸 ciuch(y), szmaty, łachy
+褻 obrzydliwe, paskudne, ohydne, sprośne
+襁 pielucha, pieluszka
+襃 (po)chwała, chwalenie, wychwalanie, wysławianie, wywyższanie, sławienie
+襌 cienkie kimono, bielizna
 襖 nieprzezroczyste przesuwne drzwi
 襟 kołnierz, klapa (marynarki); swoje wewnętrzne uczucia / emocje
+襤 szmaty, łachy, ciuchy
 襦 bielizna
+襪 skarpetka, skarpetki, skarpety 💡
+襯 bielizna
 襲 atak(owanie), nacieranie, najeżdżanie; osiąganie celu; stos, sterta
+襷 sznurek do trzymania rękawów 💡
 西 zachód geograficzny; Hiszpania 💡
 要 potrzeba, potrzebowanie; główny punkt, istota, sedno, klucz do
+覃 powiększanie, rozszerzanie, wydłużanie; głęboki, duży, wielki
 覆 wywrotka, wywracanie się; przykrywanie, okrywanie, osłanianie; bycie zrujnowanym
 覇 hegemonia, dominacja, zwierzchnictwo, przywództwo, kierownictwo, szefostwo; mistrz, czempion
+覈 badanie, dociekanie, dochodzenie (prowadzenie go)
 見 widzenie, patrzenie, oglądanie; pokazywanie; widoczny; mieć nadzieję, szanse, okazje; pojęcie, wyobrażenie, opinia, pogląd
 規 miara
 視 inspekcja 💡, kontrola; uważanie na; patrzenie, oglądanie, widzenie
 覗 podglądanie, zaglądanie. zerkanie, spoglądanie
 覚 zapamiętywanie, uczenie się (na pamięć); pojmowanie; budzenie się, trzeźwienie
+覡 różdżkarz, wróżbita, medium
 覧 dokładne przyglądanie się, patrzenie na, widzenie
 親 rodzic(e), krewny; zażyłość, bliskość, poufałość; rozdający karty
+覯 spotkanie / zobaczenie się
 観 perspektywa, widok, wygląd, warunek, stan
 覽 patrzenie / spojrzenie na, przyglądanie się, postrzeganie, badanie, kontrolowanie, sprawdzanie
-角 kąt, styk, róg
+角 kąt, styk, róg, narożnik
+觜 dziób
+觝 dotknięcie, czucie, odczuwanie; kolidowanie z, bycie w konflikcie z
 解 rozwiązywanie, rozwikłanie, klucz, wyjaśnienie, tłumaczenie, objaśnianie, (z)rozumienie; notatki; odpowiedź; anulowanie, rozgrzeszanie, uwalnianie; minuta
 触 kontakt*, styczność, dotyk; wrażenie, odczucie; obwieszczanie, ogłaszanie, proklamowanie; konflikt
 言 mówienie, słowo
@@ -4732,24 +4895,32 @@
 訃 nekrolog
 計 plan, wykres, schemat; mierzenie, miara
 訊 prośba, życzenie, wniosek, pytanie; badanie, dociekanie
+訌 pogubienie / zdezorientowanie / zaplątanie się
 討 karanie.💡; atak(owanie); porażka, pokonanie, niszczenie, podbijanie, pokonywanie
+訐 ujawnianie, wyjawianie
 訓 instrukcja, polecenie; japoński sposób czytania (wymowa) chińskich znaków; wyjaśnianie; czytanie
 託 powierzanie, zawierzanie; proszenie; udawanie, robienie aluzji
 記 skryba; relacja, sprawozdanie; narracja
+訛 akcent, dialekt
+訝 wątpliwości
 訟 oskarżanie 💡, podawanie do sądu
 訣 separacja, oddzielenie, rozdzielenie; część; tajemnica, sekret
+訥 jąkanie się
 訪 wizyta, wizytowanie, odwiedzanie; oferowanie współczucia
 設 zakładanie, utworzenie, ustanowienie, przygotowywanie, organizowanie; świadczenie, dostarczanie, zaopatrywanie
 許 pozwolenie, zezwolenie, zatwierdzenie, aprobata
 訳 tłumaczenie, powód, przyczyna; fakt, okoliczność
 訴 oskarżenie, zarzut, zarzucanie; apelowanie do; skarżenie się na ból	
+訶 łajanie, besztanie, karcenie, ruganie
 診 badanie, sprawdzanie, diagnozowanie, kontrolowanie, egzaminowanie
 註 notatka, komentarz, adnotacja
 証 dowód, dowody, świadectwo, certyfikat, dyplom
+詆 szkalowanie, oczernianie, poniżanie, potępianie, denuncjowanie
 詐 kłamstwo, oszustwo, okłamywanie, oszukiwanie, udawanie
 詑 oszukiwanie, zwodzenie, łudzenie 💡
 詔 edykt cesarski
 評 ocenianie, szacowanie; krytyka; komentarz
+詛 przekleństwo, przeklęcie, przeklinanie
 詞 część mowy, wyraz, słowo, poezja
 詠 recytacja; wiersz, poemat, piosenka; komponowanie, tworzenie poezji
 詢 konsultowanie / naradzanie się z
@@ -4757,6 +4928,7 @@
 試 test(owanie), sprawdzanie, próba, próbowanie; męka, gehenna
 詩 poezja, poemat, wiersz
 詫 przepraszanie
+詭 kłamstwo, kłamanie, okłamywanie, oszukiwanie
 詮 dyskusja, debata; wybór, selekcja; wynik, rezultat, skutek
 詰 zapakowany, zamknięty; ganienie, potępianie, besztanie; wina, winienie, obwinianie
 話 rozmowa, rozmawianie, opowieść
@@ -4769,6 +4941,7 @@
 誓 przysięga, przyrzeczenie, ślubowanie
 誕 narodzenie, (u)rodzenie się, bycie urodzonym
 誘 kuszenie, wabienie, nęcenie, (u)wodzenie, nakłanianie, zapraszanie, proszenie, fascynowanie
+誚 potępienie, (s)krytykowanie, krytyka, wina, zarzut
 語 słowo, wyraz, mowa, mówienie, język
 誠 szczerość; ostrzeganie, napominanie, upominanie; zabranianie, zakazywanie; prawda, dokładność, ścisłość, wierność
 誤 pomyłka, mylenie się, zmylenie, błąd, popełnianie błędu, wprowadzenie w błąd
@@ -4783,12 +4956,15 @@
 談 dyskusja, rozmowa, konwersacja
 請 proszenie, pytanie; zapraszanie
 諌 upominanie, ostrzeganie, przestrzeganie; odwodzenie, odradzanie
+諍 kłótnia, spór, sprzeczka, waśń
 諏 konsultowanie, radzenie się, omawianie
 諒 fakt, rzeczywistość; pojmowanie, rozumienie, zdawanie sobie sprawy
 論 argument, przemowa, rozprawa
 諜 szpiegowanie, rozpoznanie, robienie wywiadu, rekonesans, badanie
+諞 pochlebne; gładkość, swoboda
 諦 prawda, czystość, jasność, klarowność; porzucenie; poddanie się, rezygnacja
 諧 harmonia, zgoda
+諫 ostrzeganie, upominanie, odwodzenie, odwiedzenie (np. od jakiegoś pomysłu)
 諭 nagana, upomnienie, upominanie, reprymenda, karcenie, ostrzeganie
 諮 konsultowanie się z, proszenie o radę
 諳 uczenie się na pamięć, zapamiętywanie; recytowanie / mówienie z pamięci
@@ -4799,14 +4975,20 @@
 謁 audiencja (u kogoś ważnego)
 謂 powód, przyczyna; źródło, pochodzenie, geneza, początek; historia, przekaz / opowieść ustna
 謄 powielanie, kopiowanie, kopia
+謇 jąkanie się; mówienie szczerze / otwarcie
 謎 zagadka, łamigłówka, rebus; wskazówka, rada
 謙 skromny, skromność, bycie skromnym, pokora
+謚 śmianie się
 講 wykład, kazanie; klub, związek, stowarzyszenie
 謝 przepraszanie, dziękowanie, odmawianie, odrzucanie
+謠 monotonny śpiew (szczególnie w teatrze No), pieśń ludowa, ballada
 謡 piosenka, ballada; śpiewanie (w teatrze no)
+謦 kaszlenie
+謫 przestępstwo, zbrodnia
 謬 błąd, pomyłka
 謹 dyskretnie, rozważnie, skromnie, pokornie
 識 odróżnianie, rozróżnianie; wiedzieć; pisanie
+譛 obmowa 💡, oszczerstwo, zniesławienie, fałszywe oskarżenie / zarzut
 譜 zapis nutowy, nuta, pięciolinia; muzyka, dźwięk; tabela, genealogia, rodowód
 警 ostrzeganie, zwracanie uwagi; nakaz, przykazanie
 議 narada, obrady, konsultacja, dyskusja, namysł, rozwaga
@@ -4815,8 +4997,13 @@
 護 chronienie, zabezpieczanie, ochrona
 讃 (po)chwała; tytuł na obrazie
 變 zmiana; dziwny, obcy
+讌 bankiet, biesiada, uczta, przyjęcie
 讐 wróg, nieprzyjaciel; zemsta, odwet, wendetta
+讒 zniesławienie, oszczerstwo, pomówienie, szkalowanie, oczernianie
+讙 hałaśliwy, kłótliwy, swarliwy, krzykliwy
+讚 (po)chwała; tytuł obrazu
 谷 dolina
+谺 duch drzewa
 豆 fasola, groch, groszek; miniaturowy
 豈 okrzyk z niespodzianki / zaskoczenia
 豊 obfity, bogaty, szczodry, hojny, doskonały
@@ -4828,6 +5015,8 @@
 豫 zrelaksowany, rozluźniony, odprężony, spokojny 💡, komfortowy
 豸 wąż, beznogi owad; borsuk / szponiasty pies (🧩)
 豹 lampart; pantera
+豺 szakal
+貅 waleczna herbowa bestia
 貌 forma, postać, kształt, wygląd, oblicze
 貝 skorupiak, mięczak, małż
 貞 prawy, prawość; rzetelny; czystość; lojalność, wierność; stałość
@@ -4844,6 +5033,7 @@
 貰 branie, uzyskiwanie, otrzymywanie; mieć
 貳 2
 貴 (drogo)cenny, wartościowy; szacunek, poważanie; honor
+貶 poniżanie, upadlanie, degradowanie, ubliżanie, umniejszanie
 買 kupowanie
 貸 (wy)pożyczanie, wynajmowanie (komuś)
 費 wydatek, koszt; konsumowanie; marnotrawstwo, strata
@@ -4854,10 +5044,12 @@
 賃 opłata, zapłata, taryfa; wynajem, wynajmowanie, czynsz, koszt
 賄 łapówka, zaopatrzenie, finanse, finansowanie
 資 aktywa, majątek, zasoby, kapitał, fundusz, środki; wnoszenie (np. swojego wkładu); dane; bycie sprzyjający
+賈 nabywanie, kupowanie, kupiec, handlarz
 賊 włamywacz, rabuś, złodziej; buntownik, zdrajca
 賎 gardzenie, pogardzanie, wzgardzanie; margines społeczny, środowisko przestępcze 💡, bieda, ubóstwo, nędza
 賑 kwitnięcie, rozkwitanie; tętniący życiem; dobrobyt, pomyślność, szczęście, powodzenie
 賓 V.I.P.; gość
+賚 prezent, podarunek, dar
 賛 aprobowanie, akceptowanie, zatwierdzanie, przyjmowanie; chwalenie, wychwalanie; tytuł lub napis na obrazie; asysta, asystowanie, pomaganie; zgadzanie się z
 賜 grant, dotacja; podarunek, prezent; skarb; dobrodziejstwo; wyniki
 賞 nagroda, pochwała
@@ -4868,10 +5060,16 @@
 質 substancja; jakość; sprawa; temperament
 賭 ryzyko, hazard, stawka, zakład
 賴 poleganie na; fałszywie oskarżać
+賻 kondolencyjny prezent
 購 subskrypcja, kupowanie, nabywanie
 賽 kostka; odwiedzanie świątyni
+贄 ofiara, ofiarowanie, poświęcenie
+贇 piękne
 贈 prezenty; prezentowanie czegoś, wysyłanie, dawanie, podarowanie, nagradzanie, przyznawanie
+贊 pomoc, pomaganie, wsparcie, wspieranie, asystowanie
 贋 falsyfikat, podróbka, podrabianie, fałszowanie, fałszerstwo
+贍 mieć dość (czegoś); dodawanie do
+贛 prowincja Jiangxi, miejsca weń
 赤 czerwony
 赦 przebaczenie, wybaczenie, odpuszczenie
 赫 nagle; rozjaśnianie, rozświetlanie, oświetlanie
@@ -4883,52 +5081,81 @@
 越 przekraczanie, przekroczenie, przewyższanie, prześciganie,; odnoszenie sukcesu;  przenoszenie się do; Wietnam
 趣 sens, wymowa (czegoś), sedno, istota rzeczy; elegancja; zainteresowanie, upodobanie; proces, przebieg, stawanie się; mieć tendencję
 趨 biec; iść; szybki, prędki; mieć tendencję w kierunku
-足 noga, stopa; bycie wystarczającym, dostatecznym; licznik par obuwia
+足 noga, stopa; bycie wystarczającym, dostatecznym; pary obuwia (🧮)
+趾 odcisk / ślad stopy, pozostałość, szczątki, resztki
 距 duża odległość
+跟 obcas, pięta
 跡 ślad, trop, odcisk, odbicie; druk
 跨 bycie; usiąść lub stanąć okrakiem, siedzenie okrakiem; rozciąganie się ponad
 跪 klękanie
+跫 odgłos kroków
 路 ścieżka 💡, droga, trasa, szlak, dystans
-跳 podskok, przeskok, ćwierćskok, skok; szarpanie; pchnięcie; plusk; warkot, bełkot
+跳 (pod~/prze~/ćwierć~)skok; szarpanie; pchnięcie; plusk; warkot, bełkot
 践 nadepnięcie, deptanie; praktyka, realizowanie, przeprowadzanie, robienie
+踈 zaniedbanie, lekceważenie, niedbały, nieostrożny, nieuważny, niestaranny
 踊 przeskok, podskok; taniec
 踏 krok; szacowanie, wycenianie; uchylanie się od zapłaty
+踐 (z/)deptanie, (na/przy)deptywanie; praktyka, realizowanie, wykonywanie
+踝 kostka (u nogi)
 踪 pozostałość, trop, ślad / odcisk (stopy), wskazówka
+踰 przekraczanie
 蹄 kopyto 💡
+蹇 okaleczenie, uszkodzenie
+蹉 potknięcie, potykanie się 💡
+蹙 ciasne / wąskie miejsce; gniewne spojrzenie, grymas; nadchodzenie, zbliżanie się
 蹟 szczątki, ślady, pozostałości; odcisk / ślad stopy
+蹠 podeszwa stopy
+蹣 zataczanie / chwianie się, chwiejny krok
 蹴 kopnięcie 💡, kopniak
+躅 stukanie stopami; ruiny
 躍 (pod)skok, podskakiwanie, skakanie, taniec 💡
+躙 posuwanie się, (po/z)deptanie, tratowanie
 身 ktoś, osoba; swoja pozycja w życiu
+躬 ciało; sam, siebie
 躯 ciało, zwłoki, trup; drzewo ze zgniłym rdzeniem
+躰 ciało, istota; obiekt; rzeczywistość
+躱 unik(anie), omijanie; odbicie, odparcie; parowanie
+軅 wkrótce po, niebawem; prawie, nie(o)mal, nieomal; nie więcej / nie bardziej niż; mimo wszystko, w końcu
+軆 grono, grupa, zespół, klasa, jednostka, oddział
+軈 wkrótce po, niebawem; prawie, niemal(że), wnet; całkiem; nie bardziej niż; mimo wszystko
 車 samochód, pojazd
 軌 bruzda, koleina; koło; tor; model, norma, sposób robienia
 軍 armia, wojsko, siły, oddziały, żołnierze; wojna, bitwa
 軒 mieszkanie, dom (🧮), okap dachu
+軛 jarzmo, niewola, brzemię
 軟 miękki 💡
 転 obracanie, kręcenie, toczenie, odwracanie przewracanie; zmienianie, odmienianie
 軸 oś 💡, trzpień, sworzeń; (licznik książkowych) zwoje; łodyga
 軽 lekki 💡, błahy, mało znaczący, nieistotny, nieważny
 較 kontrast(owanie), porównywanie
 載 jazda, jechanie; wsiadanie; miejsce; rozkładanie, rozłożenie; 10**44; rekord, zapis, publikowanie
+輊 niskie, dolne, małe
+輌 pomocniczy numer dla pojazdów
 輔 pomoc
 輝 blask, błysk, błyszczenie, świecenie się, lśnienie
+輟 zatrzymywanie; naprawianie, reperowanie, łatanie
 輩 kolega, towarzysz; ludzie
 輪 koło, kółko, okrąg, obręcz, licznik kół i kwiatów; pętla, pętelka
 輯 zbieranie, kolekcjonowanie, gromadzenie, kompilowanie, kompletowanie
 輸 przesyłka; wysyłanie, transport; być niższej jakości, niższy rangą
 輿 palankin 📖; nosze pogrzebowe; opinia publiczna; ziemia
 轄 kontrola, nadzór; zarządzanie, administracja; klin
+轌 sanie, sanki, saneczki
 轍 koleina, wyżłobienie, ślady kół
+轎 palankin, nosze
+轜 karawan
 轟 ryk 💡, ryczeń, grzmot, odgłos wybuchu
 轡 wędzidło 📖
+轤 krążek, koło
 辛 korzenny, pieprzny, ostry, gorzki, cierpki, pikantny, gryzący
 辞 rezygnacja; słowo, termin, określenie, wyrażenie
 辟 fałsz(ywy), nieprawdziwy; (u)karanie, wymierzenie kary; przestępczość, przestępstwo, zbrodnia; prawo
 辣 ostry, pieprzny, pikantny 💡; okrutny, srogi, bezlitosny
 辧 zarządzanie, kierowanie; robienie; radzenie sobie / obchodzenie się z
 辨 rozróżnienie, odróżnienie; pozbywanie się; rozprawienie się
+辭 wyrazy, mowa, wyrażenie, zwrot, fraza, zdanie
 辮 warkocz, splot, plecionka
-辰 znak na smoka; 7-9 godzina (rano); piąty znak w chińskim horoskopie; smok shin (komponent)
+辰 smok; 7-9 godzina (rano); 5-ty znak w chińskim horoskopie; smok shin (🧩)
 辱 wprawienie w zakłopotanie, zawstydzenie, wstyd, upokorzenie
 農 rolnictwo, rolnik
 辶 chodzić drogą (skrócona odmiana 辵) 🧩
@@ -4943,11 +5170,13 @@
 近 blisko, bliski, niedaleko, w pobliżu; wcześnie; pokrewny; równoznaczny
 返 powrót; odpowiedź; znikanie, gaśnięcie; spłacanie, zwracanie, oddawanie
 迚 ten sposób albo inny; bardzo
+迢 dalekie, odległe, oddalone
 迦 (używane fonetycznie)
 迩 zbliżanie się, podejście, podchodzenie; (po)bliski, niedaleki
 迪 pouczanie; ścieżka, droga
 迫 ponaglanie, popędzanie, naglenie; naciskanie, zmuszanie
 迭 zmiana, przemiana
+迯 ucieczka, uciekanie, umykanie, zbieganie, unik(anie)
 述 wzmianka, nadmienienie, wspomnienie; oświadczenie, mówienie, relacjonowanie
 迷 zabłądzenie, zagubienie, gubienie się, zmylenie drogi; bycie zakłopotanym, w wątpliwości, błądzenie, złudzenie, iluzja
 迹 ślad, znak, odbicie, odciskanie, oznaczanie; wrażenie, impresja
@@ -4957,10 +5186,12 @@
 送 eskorta 💡, wysyłanie
 逃 ucieczka, uciekanie, umykanie, uchylanie się; ignorowanie; uwolnienie, oswobodzenie
 逆 odwrotnie, przeciwnie, przeciwieństwo; nikczemny, okropny
+逋 uciekanie, zbieganie, umykanie
 透 przezroczysty; przenikanie, przebijanie, przedzieranie się; filtr(owanie)
 逐 ściganie, gonienie 💡, rozpędzanie, wyganianie; wykonanie, osiągnięcie, zdobycie
 逓 zmiana, tura, na zmianę, po kolei; wysyłanie, przesyłanie
 途 droga, trasa, ścieżka
+逖 dalekie, odległe, oddalone 💡
 逗 stop, zatrzymywanie
 這 pełzanie, czołganie się, raczkowanie, rozciągać się (o winorośli)
 通 ruch, przejeżdżanie, dojeżdżanie, przechodzenie, mijanie; aleja; licznik listów, notatek, dokumentów, itp.
@@ -4969,11 +5200,13 @@
 造 tworzenie, robienie; struktura, budowla, konstrukcja
 逢 randka, spotkanie, schadzka
 連 zabieranie ze sobą, dołączanie, łączenie, przyłączanie, wiązanie; prowadzenie, przewodzenie; partia, ekipa, grupa, gang, towarzystwo, klika
+逧 jar, wąwóz, parów, dolina, kotlina
 逮 areszt, pojmanie, schwytanie; pościg, pogoń
 週 tydzień
 進 postępowanie, postępować, posuwanie się, przesuwanie (do przodu), promowanie
 逸 odchylanie się, zbaczanie, odbieganie; bezczynność, czas wolny, wypoczynek, rekreacja; nietrafienie, niezdołanie osiągnąć; ignorowanie, pomijanie; odparowanie, odpieranie; różnienie się, rozchodzenie się
 逼 popędzanie, ponaglanie, naglenie; zmuszanie, wymuszanie; groźny
+逾 przejście, przekroczenie, przechodzenie
 遁 uciekanie, ucieczka 💡, umykanie, \nuchylanie się; uwolnienie, uwalnianie, oswobodzenie
 遂 osiąganie, zdobywanie, realizowanie, finalizowanie; popełnienie samobójstwa
 遅 (po)wolny, opóźniony, późny, zaległy, odwlekanie
@@ -4983,9 +5216,12 @@
 運 szczęście, powodzenie; przeznaczenie, los; noszenie, transport; postęp, osiągnięcie, rozwój
 遍 wszędzie; szeroko, ogólnie; czasy
 過 przesadzanie, przekraczanie; błąd, pomyłka
+遑 czas wolny, wypoczynek, rekreacja 💡
 道 droga, ulica, jezdnia; dzielnica; podróż, kurs; lekcja, morał , moralny, nauki, nauczanie
 達 osiąganie, zdobywanie, przybywanie 📖
 違 różnica
+遖 brawo, godne podziwu, zachwycające, wspaniałe
+遘 spotkanie
 遜 pokorny, skromny
 遠 daleki, odległy
 遡 iść pod prąd; odtwarzanie przeszłości
@@ -4994,22 +5230,28 @@
 適 odpowiedni, nadający się; okazjonalny, sporadyczny, rzadki; wykwalifikowany, kompetentny
 遭 spotkanie, przesłuchanie; stowarzyszenie, towarzystwo; łączenie
 遮 przejęcie, przychwycenie; przerywanie, przeszkadzanie, blokowanie
+遲 późny, spóźniony, (po)wolny, opieszały, spóźnienie, opóźnienie, zwłoka
 遵 przestrzeganie, stosowanie się do, słuchanie się, postępowanie zgodnie z; uczenie się
 遷 przemiana, przekształcenie; przenoszenie, przesuwanie; zmienianie, odmienianie
 選 wybór, wybieranie, selekcja, preferowanie
 遺 zostawanie w spadku / za sobą, zapisanie w testamencie
 遼 daleki, odległy
 避 uchylanie się, unikanie; zapobieganie, ustrzec się przed
+邀 iść na spotkanie, (przy(wołanie, wzywanie
 邃 głęboki
 還 odsyłanie, odesłanie, powrót, wracanie
 邑 wieś, wioska, społeczność wiejska, prawa wioska (komponent)
 那 co?
 邦 ojczyzna, (mój) kraj, Japonia
+邨 osada, wioska, wieś, wiejskie, chłopskie
 邪 nikczemny, niegodziwy, zły; niesprawiedliwość, nieuczciwość
+邱 wzgórze, pagórek, górka, wzniesienie
+邵 nazwa miejsca
 邸 rezydencja, posiadłość, mieszkanie
 郁 postęp kulturowy; perfumy
 郊 peryferia, przedmieścia, obrzeża miasta, obszar wiejski
 郎 syn 🧮
+郛 ziemne fortyfikacje wokół zamku
 郡 okręg administracyjny, rejon, dystrykt
 部 sekcja, fragment, część; wydział; biuro; klasa; kopia, licznik kopii gazet i magazynów
 郭 ogrodzenie, umocnienie, fortyfikacje; kwatery, dzielnica czerwonych latarni
@@ -5017,32 +5259,39 @@
 郷 miasto rodzinne, rodzime miejsce; wieś, wioska; rejon, region
 都 metropolia, stolica; wszystkie, wszystko
 鄭 starożytna chińska prowincja
-酉 zachód; ptak, znak na ptaka; 17-19 (godzina); symbol koguta; dziesiąty znak w chińskim zodiaku; sake (🧩)
+酉 zachód; ptak; 17-19 (godzina); kogut; 10-ty znak w chińskim zodiaku; sake (🧩)
 酋 wódz, naczelnik
 酌 obsługiwanie baru lub bufetu, podawanie / serwowanie / nalewanie sake, goszczenie; chochla, łyżka; wyciąganie (wody), pompowanie
 配 dystrybucja, rozdawanie; małżonek, małżonka; wygnanie, zesłanie; racjonowanie, reglamentacja
 酎 sake, alkohol
 酒 sake, alkohol, napój alkoholowy
 酔 pijany, upojony, otruty; czuć się niedobrze; uszczęśliwiony, oczarowany, urzeczony
+酘 ponowna fermentacja / warzenie
 酢 ocet; kwaśny, cierpki, kwas
+酣 wysokość / szczyt (czegoś); pełen zwrot
 酪 produkt mleczny 💡, nabiał, serwatka; bulion, rosół; sok owocowy
 酬 spłata, odpłata; nagroda
+酲 kac
 酵 fermentacja
 酷 okrutny, srogi, surowy, potworny, niesprawiedliwy
 酸 kwas, kwaśny, cierpki; gorycz, rozgoryczenie
 醂 usuwanie cierpkości; wybielacz w wodzie
 醇 czyste sake; czystość, nieskazitelność; uczucie, miłość, przywiązanie
+醉 upicie się, upojony, czucie się niedobrze, otruty, zatruty; uszczęśliwiony, oczarowany, urzeczony
+醋 ocet
 醍 serwatka; dobre buddyjskie nauczanie
 醐 gotowane masło
 醒 obudzenie się, (o~/wy~)trzeźwienie, bycie pozbawionym złudzeń
 醗 fermentacja, piwowarstwo, browarnictwo 💡
 醜 brzydki, okropny, wstrętny, nieczysty, źle wyglądający; wstyd
 醤 rodzaj miso
+醬 dowolna żywność o konsystencji dżemu lub papki
 醸 warzenie (piwa); zaparzanie (herbaty); przyczyna, powód
 釀 napar, browar, wywar; przyczyna, powód
 釆 dzielenie, podział, rozdzielanie, separowanie; ryż ze składnikami na wierzchu (🧩)
 采 kości do gry; forma, kształt, wygląd, kolorystyka; branie, zbieranie, gromadzenie
 釈 tłumaczenie, wyjaśnianie
+釉 emalia, szkliwo, polewa, glazura
 里 ri (jednostka miary, ok. 3,9 km); wioska; dom rodziców; liga
 重 ciężki; ważny, szacunek, poważanie, respekt, podziw; kładzenie jedno na drugie, układanie na stercie, usypywanie; zgięcie
 野 równina, pole; prosty, wiejski; życie cywilne
@@ -5054,12 +5303,17 @@
 釣 wędkarstwo, łowienie ryb; kuszenie, wabienie, łapanie w sidła
 釦 guzik, przycisk
 釧 bransoletka 💡
+釶 halabarda 📖
 鈍 nieciekawy, nudny, wolny, durny, głupi, tępy, stępiony
 鈎 hak, haczyk, zaczep; nawias
+鈔 wybór, selekcja; streszczenie, podsumowanie;\n⅒ shaku (tradycyjna jednostka miary)
 鈴 mały dzwoneczek, dzwonek
 鈷 kobalt 📖
 鉄 żelazo
+鉅 duże, wielkie, wspaniałe
+鉐 mosiądz
 鉛 ołów
+鉞 topór
 鉢 miska, pojemnik (na ryż); korona
 鉤 hak, haczyk; kolec; nawias kwadratowy
 鉦 dzwon(ek), gong
@@ -5069,9 +5323,12 @@
 銃 pistolet, broń
 銅 miedź
 銑 surówka metalu, żeliwo
+銕 żelazne, solidne, silne, mocne 💡, twarde
 銘 inskrypcja, napis, podpis (rzemieślnika)
 銚 butelka sake
+銜 wędzidło (dla konia)
 銭 sen 📖, moneta, pieniądze
+銷 usuwanie, kasowanie, wymazywanie, wycieranie; zamykanie (drzwi)
 鋏 nożyczki
 鋒 sztylet; czubek miecza; samochód festiwalowy; unoszenie się na wodzie
 鋤 pług, łopata 💡
@@ -5082,6 +5339,7 @@
 鋸 piła, piłowanie (drewna)
 鋼 stal
 錆 rdza; zmatowienie; nalot
+錏 osłona szyi i karku
 錐 świder, wiertarka; szydło; piramida, stożek
 錘 waga, ciężarek; pion; wrzeciono
 錠 zamek, kłódka; kajdany, okowy, pęta, więzy
@@ -5096,41 +5354,61 @@
 鍍 platerowanie 📖, posrebrzanie, pozłacanie, złocenie
 鍔 osłona miecza; rondo kapelusza
 鍛 kuźnia, kucie, hartowanie; dyscyplina
+鍜 zbroja ochraniająca szyję
+鍠 odgłos dzwonów i bębnów
 鍬 motyka z długim ostrzem
 鍵 klucz
+鍼 igła
 鍾 zbieranie, gromadzenie
 鎌 sierp, kosa; podstęp, trik
+鎔 topnienie, roztopienie, roztapianie, rozpuszczanie
 鎖 łańcuch, kajdany; połączenie, związek
 鎗 dzida, włócznia, lancet, oszczep
 鎚 młot(ek) 💡, pobijak
 鎧 zakładanie zbroi, zbrojenie się
+鎬 krawędź ostrza
 鎭 starożytne centra utrzymania pokoju
 鎮 uciszanie, uspakajanie; starożytne centra utrzymania pokoju
+鏈 łańcuch, kajdany; połączenie, związek
 鏑 ostrze / grot strzały
+鏖 masakra, rzeź, pogrom, jatka, anihilacja, zagłada, zniszczenie, eksterminacja
 鏡 lustro, zwierciadło; wierzch beczki; oferowanie okrągłego ciasteczka ryżowego
 鐘 dzwon, gong
 鐙 strzemię 💡📖, strzemiączko
+鐡 żelazo
 鐸 duży ręczny dzwon
 鑄 rzucanie; bicie, wybijanie
 鑑 próbka; wyciągnąć przestrogę z, wziąć sobie do serca ostrzeżenie; uczenie się od
 鑓 dzida, oszczep 💡, włócznia, lanca
+鑞 lut, lutowanie
+鑰 klucz, zamek, zamknięcie, zamykanie
+鑷 rwanie / wyrywanie włosów; pinceta, pęsetka, szczypczyki
+鑿 dłuto, rydel
 長 długi; lider, przywódca; starszy, wyższy rangą
-門 brama, wrota, furtka; licznik dział
+門 brama, wrota, furtka; działo (🧮)
 閃 (błysk)anie; wymachiwanie, wywijanie
 閉 zamknięty, zamykanie
 開 otwarcie, otwieranie; rozkładanie, rozpakowywanie, rozwijanie, odpieczętowanie
 閏 dodanie dnia do kalendarza; bezprawny tron
 閑 czas wolny, wypoczynek, odpoczynek
 間 przerwa, odstęp, interwał, pomiędzy, przestrzeń
+閘 zastawka / śluza wodna, blokada, zamknięcie, zamek
+閙 hałasujący, hałaśliwy
 関 połączenie, związek; bariera, brama, ogrodzenie, furtka; wymaganie; wiązanie się z, dotyczący, w odniesieniu do
 閣 wieża, wysoki budynek, pałac
 閤 mała boczna brama 💡
 閥 klika, frakcja, klan, ród; pochodzenie, rodowód
 閲 inspekcja, przegląd, sprawdzanie
+閾 próg
 闇 ściemnienie się, ciemność, mrok; bałagan, nieporządek
+闌 wzrastać wysoko
+闕 brak(owanie), deficyt, niedostatek, niedobór; nie udać się; pałac cesarski
 闘 walka, wojna
+關 połączenie; bariera, zapora, przeszkoda, brama; obejmowanie, dotyczenie
 阜 wzgórze, pagórek, kopiec; wioska (🧩)
+阨 blokowanie, utrudnianie; wąskie, zwężenie, ograniczone; ból, cierpienie, udręka
 阪 wzgórze, zbocze, stok
+阮 nazwa miejsca
 防 zapobieganie, bronienie, chronienie, strzeżenie, stawianie oporu
 阻 krzyżowanie (np. czyiś planów), psucie (szyków), udaremnianie, uniemożliwianie, utrudnianie, blokowanie, odstraszanie, zapobieganie; oddzielenie się od
 阿 Afryka; płaski, równy; kąt, róg, zakątek, zaułek
@@ -5139,12 +5417,15 @@
 降 schodzenie, zstępowanie, spadanie; obniżanie; poddawanie się
 限 limit, ograniczenie; najlepiej jak się potrafi
 陛 wysokość / wyniosłość / stopnie (do tronu)
+陞 wspinanie / wdrapywanie / pięcie się, iść w górę
 院 instytucja, świątynia, posiadłość, budynek, szkoła
 陣 obóz 💡, obozowisko; szyk bojowy, szeregi, żołnierze, pozycja armii; nagły, niespodziewany; krótki czas
 除 wyłączanie, wykluczanie, pomijanie, usuwanie, pozbywanie się, anulowanie; dzielenie (x/3)
 陥 zawalanie, runięcie, upadanie, upadek (zamku); wpadanie w, schwytanie w pułapkę / sidła
+陦 wyspa
 陪 hołd, głęboki ukłon; podążanie, iść za, towarzyszenie, służenie, zajmowanie się
 陰 cień; yin, negatywny element; narządy płciowe / rozrodcze; sekret, tajemnica
+陲 granica, brzeg, kres
 陳 okazywanie, oświadczenie, wyrażanie; odnoszenie się; wyjaśnianie, tłumaczenie
 陵 mauzoleum, cesarski grobowiec; wzgórek, kopiec, kurhan, wzgórze, pagórek
 陶 ceramika, porcelana
@@ -5160,6 +5441,8 @@
 階 piętro, schodek, stopień, poziom, licznik pięter budynku
 随 iść za; pomimo że, nawet jeśli, niezależnie od; podczas, w trakcie; oba(j), wszystko; przestrzeganie, podporządkowanie się, stosowanie się do; na łasce (fal)
 隔 izolowanie; zastępca, zmiennik; dystans, odległość; odrębny, oddzielny; przepaść, rozłam
+隗 wysoki, skromy, spadzisty, urwisty
+隘 wąskie, ciasne; przesłanianie, zwężanie, ograniczanie, utrudnienia
 隙 pęknięcie, szczelina, rozpadlina; niezgoda, waśń; okazja, możliwość; czas wolny, wypoczynek, rekreacja
 際 okazja; strona, krawędź, brzeg, skraj; niebezpieczny, żądny przygód, śmiały, odważny, nieprzyzwoity, obsceniczny, niemoralny; czas, kiedy
 障 powstrzymywanie, przeszkadzanie, utrudnianie, ograniczanie; uraz, szkoda, krzywda
@@ -5167,6 +5450,8 @@
 隣 sąsiedztwo, sąsiedni, sąsiadujący, po sąsiedzku, przyległy
 隧 s~/o~/u~padanie; obejście, omijanie
 險 niezdobyte, niedostępne, strome miejsce; niezagrożona pozycja; bystre oko
+隰 bycie wilgotnym, mokrym
+隱 chowanie, ukrywanie, skrywanie, tajenie, osłanianie
 隶 niewolnik; łapać 🧩
 隷 niewolnik, sługa, służący; więzień, kryminalista, przestępca; stronnik
 隹 (leciwy) ptak (🧩)
@@ -5178,10 +5463,13 @@
 雅 elegancki, wytworny, gustowny, wyrafinowany, pełen gracji, wdzięku, wyszukany
 集 zbierać / spotykać się, zgromadzenie; rój, chmara, stado
 雇 zatrudnianie
+雋 przewyższanie, przodowanie, prześciganie, górowanie
 雌 damski, kobiecy, żeński; samica
+雍 zmniejszanie, łagodzenie
 雑 rozmaity, różnorodny, pomieszany
 雙 para (🧮); zbiór, zestawienie, porównanie
 雛 pisklę, kurczątko, młody gołąb, kaczątko, kaczę; lalka
+雜 (z/wy)mieszany, (z)mieszanie, miksowanie
 離 odczepianie, separowanie, rozdzielanie, rozłączenie, oddzielenie, odłączanie, odchodzenie
 難 trudny, niemożliwy, trudność, kłopot, wypadek, defekt
 雨 deszcz
@@ -5191,34 +5479,45 @@
 雲 chmura
 零 0, nic; rozlanie, rozlewanie, wylewanie
 雷 grzmot, piorun 💡, błyskawica
+雹 grad
 電 elektryczność
 需 popyt, zapotrzebowanie, potrzeba
 震 trzęsienie, trząść się, potrząsanie, drżenie, drganie, dygotanie
 霊 duch, dusza
+霑 zwilżanie, skrapianie, nawilżanie, namoczenie, zmoczenie, woda
 霜 mróz, szron
 霞 mgła, zamglenie, zamglony (np. obraz), rozmyty (np. obraz), zamazany, nieprzejrzysty
+霤 krople deszczu spadające z okapu dachu; okap dachu
 霧 mgła, zamglenie
+霰 grad, gradowe kulki; małe kostki
 露 rosa; łzy; odsłanianie, odkrywanie, eksponowanie; Rosja
 霸 zwierzchnictwo, kierownictwo, przywództwo, przewodnictwo, supremacja
 青 niebieski; zielony
-靖 spokojny, pokojowy
+靖 spokojny, pokojowy 📖
 静 cisza, spokój; bierność
 靜 spokój, cisza
 非 pomyłka, błąd; odmowa; niesprawiedliwość; nie-
 面 maska; twarz, rysy twarzy, cechy; powierzchnia
+靤 pryszcz, krosta, wyprysk
 革 skóra; reforma; spoważnienie, stanie się poważnym
 靭 miękki, giętki, elastyczny; trzepotanie, drganie
 靴 buty 💡
 鞄 waliz(k)a, torba, torebka
+鞆 karwasz łucznika (ochrona l przedramienia)
+鞋 słomiane sandały
 鞍 siodło, siodełko
+鞐 zacisk, klamra, zapięcie, zamknięcie, zatrzask
 鞘 pochwa, futerał; osłona; powłoka, skorupka, łupina (fasoli), roślina
 鞠 piłka, kula
+鞣 skóra garbowana
 鞭 bicz, bat, pejcz; licznik kary chłosty
+鞳 dudnienie, buczenie, burczenie, bulgotanie
 韃 bat, bicz; nazwa regionu
 韋 garbowana skóra; otaczać, przeciwstawiać 🧩
-韭 por 🧩
+韭 por (warzywo) 🧩
 韮 por
-音 dźwięk
+韲 sałatka warzywna / jarzynowa
+音 dźwięk, odgłos
 韻 rym; elegancja, ton
 響 echo, dźwięk, dudnienie, drganie, wibrowanie
 頁 strona, kartka
@@ -5235,6 +5534,7 @@
 頗 uprzedzony, stronniczy, tendencyjny; niezmiernie, nadzwyczaj
 領 jurysdykcja, kompetencja, władza, zwierzchnictwo; posiadłość, terytorium, lenno, feudum
 頚 szyja, kark, głowa
+頡 odlatywanie, wzlatywanie, uniesienie się, polecenie w górę
 頬 policzek, buzia
 頭 głowa; licznik dużych zwierząt
 頴 kłos zboża; inteligencja, pomysłowość, spryt, zręczność
@@ -5246,11 +5546,15 @@
 顔 twarz, wyraz twarzy
 顕 pojawianie / ukazywanie się; istnienie, egzystowanie
 願 petycja, prośba, życzenie; przysięga; nadzieja
+顚 szczyt, wierzchołek; niepokój, zaniepokojenie; zasmucony, zmartwienie
 顛 przewrót, przewrócenie, wywracanie; szczyt, wierzchołek; źródło, początek, geneza
 類 rodzaj, typ, klasa 💡
 顧 oglądanie się za siebie, odwrócenie się, patrzenie wstecz, przegląd, sprawdzanie siebie
+顯 jawne, oczywiste, widoczne, ewidentne, wyraźne; manifest, wystawa, pokaz
+顰 grymas, gniewne spojrzenie, podnoszenie brwi, krzywienie się
 風 wiatr, powietrze; styl, sposób, wygląd, zwyczaj, moda, rodzaj
 颯 nagły, niespodziewany, szybki, prędki; odgłos wiatru
+飄 obracanie, przewrócenie; fala, falowanie, powiewanie 💡
 飛 latanie, skakanie; pomijanie (stron); rozrzucanie, rozsypywanie, rozpraszanie
 飜 przerzucanie, wywracanie
 食 jeść, jedzenie, pożywienie, posiłek
@@ -5270,15 +5574,23 @@
 餌 jedzenie; przynęta; ofiara; kuszący zysk
 餐 jedzenie 💡; picie; połykanie
 餓 głodowanie, głodny; pragnienie
+餔 jeść; późny popołudniowy posiłek
+餝 ozdoba, dekoracja, dekorowanie, upiększanie
+餞 pożegnalny prezent
 餡 dżem z fasoli
+餤 jedzenie, pokarm, karma, pożywienie; jedzenie pieczone w cieście; postęp; kuszenie, nęcenie, wabienie, zachęcanie, pobudzanie
 館 (duży) budynek, rezydencja, pałac
 饂 japońskie kluski
 饅 pierogi z nadzieniem z fasoli; manjuu
+饌 jedzenie, ofiara
+饒 obfite, bujne, liczne
+饕 chciwy, łakomy, żarłoczny, wygłodniały
 饗 bankiet, przyjęcie
 首 szyja; licznik piosenek i wierszy
 香 kadzidło, zapach (przyjemny), woń, perfumy
 馨 aromatyczny, wonny, pachnący; balsamiczny, kojący; korzystny, przychylny
 馬 koń
+馭 jazda konno
 馳 bieg, galop, cwał, jechanie; pływanie, żeglowanie; wygranie (sławy); meldunek, depesza
 馴 przyzwyczajenie się, oswojony, doświadczony
 駁 zaprzeczenie, sprzeczność, niezgodność
@@ -5289,22 +5601,37 @@
 駐 przerwa, zatrzymywanie się, mieszkanie w, przebywanie
 駒 źrebak, źrebię, kucyk, koń
 駕 pojazd, palankin, nosze; zaprzęganie zwierzęcia
+駭 bycie zdziwionym, zaskoczonym
+駱 biały koń
+駻 wściekłość, furia, szał, zdziczenie
 駿 dobry koń; prędkość; szybka osoba
 騎 jeździec (🧮), jeżdżenie na koniu, jazda konna
 騒 burzliwy, hałaśliwy, robienie zamieszania / szumu / hałasu, hałas, zgiełk, wrzaski, przeszkadzanie, zakłócanie, ekscytowanie
 験 weryfikacja, sprawdzanie, testowanie; efekt, skutek
 騨 nakrapiany szary koń
+騫 dźwiganie, podnoszenie, unoszenie; błądzenie, mylenie się; podskakiwanie, skakanie
 騰 skakanie 💡, podskakiwanie; wzrost, podwyżka; iść, posuwanie się naprzód, postępowanie
+驀 iść prosto do przodu
+驕 duma, pycha, arogancja, wyniosłość
 驚 dziwienie się, zdumiewanie, bycie zaskoczonym, zdziwionym, zdumiony, przerażony, przestraszony
+驩 przywitanie, pozdrowienie; bycie szczęśliwym, zadowolonym; świętowanie, celebrowanie
+驫 wiele koni
 骨 szkielet, kość, kości, szczątki
+骰 kości (do gry), kostka
 骸 kość, kości; ciało, korpus
 髄 sedno, istota
 體 ciało, substancja, przedmiot
 高 wysoki; drogi
-髟 włosy 🧩
+髟 długie (wiszące) włosy (🧩), grzywka
+髦 grzywka, długie włosy; doskonałość, perfekcja, znakomitość
 髪 włosy (na głowie)
 髭 zarost, wąsy, broda
-鬥 walka 🧩
+髮 włos(y)
+髱 kok z włosów, kok w kształcie spirali, zwinięty warkocz
+鬚 broda, zarost, wąsy
+鬥 walka; uszkodzona brama 🧩
+鬧 sprzeczka, kłótnia, waśń, zwada, ostre spieranie się, gorące dyskutowanie
+鬨 walka, bitwa, bój; okrzyk wojenny
 鬯 wino ofiarne; wonne zioła 🧩
 鬱 przygnębienie, smutek, depresja, melancholia; bujny, obfity
 鬲 kocioł (bulwiasty) 🧩
@@ -5312,23 +5639,38 @@
 鬼 zły duch, diabeł, demon
 魁 pionier, prekursor 💡
 魂 dusza, duch
+魃 susza, bóg suszy
+魄 dusza, duch
 魅 fascynacja, zachwyt, oczarowanie, czar, urok
+魏 wysokie, duże; Królestwo Wei
+魑 duchy gór
 魔 wiedźma, czarownica; demon, diabeł, zły duch
 魚 ryba
-魯 głupi, niemądry; Rosja
+魯 głupi, niemądry; Rosja 📖
 鮎 słodkowodny pstrąg; stynka (ryba)
+鮑 uchowiec, ucho morskie (rodzaj skorupiaka)
 鮒 karp
+鮖 głowacz
+鮨 sushi, przyprawiony ryż
 鮪 tuńczyk
 鮫 rekin 💡
 鮭 łosoś 💡
 鮮 świeży; wyraźny, obrazowy, czysty, jasny; Korea
+鮴 sumik, skorpena, płaskogłów (🐠); okładzinka (rodzaj małża)
 鯉 karp
+鯏 małż z krótką szyją, jelec (ryba z rodziny karpiowatych), kleń (gatunek ryby)
+鯒 płaskogłów (ryba)
 鯖 makrela 💡
 鯛 lucjan czerwony (gatunek ryby)
+鯡 śledź
 鯨 wieloryb
 鯵 ostrobok (gatunek ryby) 💡
+鰆 makrela hiszpańska
+鰈 sola, flądra (gatunek ryby)
 鰍 kur diabeł 💡 (ryba)
 鰐 aligator, krokodyl
+鰕 krewetka, homar
+鰛 sardynka
 鰭 płetwa
 鰯 sardynka
 鰹 bonito 💡
@@ -5337,39 +5679,59 @@
 鱒 pstrąg tęczowy
 鱗 łuska (ryby)
 鳥 ptak, kurczak
+鳧 dzika kaczka / krzyżówka; zakończenie, koniec; sufiks
 鳩 gołąb
 鳳 mityczny ptak (samiec)
 鳴 ćwierkanie, świergot, cykanie, kwilenie, śpiew / odgłos ptaków; szczekanie, ujadanie; odgłos zwierząt; dźwięk; dzwonienie; echo; trąbienie
 鳶 kania czarna 📖; strażak; hak
+鴆 trujący chiński ptak
 鴇 dzika gęś; ibis czubaty; burdelmama
+鴈 dzika gęś
 鴎 mewa
 鴒 motacilla 📖
 鴛 samiec kaczki mandaryńskiej
+鴟 kania, jastrząb
 鴦 samica kaczki mandaryńskiej
 鴨 kaczka dzika / krzyżówka; naiwniak; jeleń
+鴪 szybki lot / latanie, nalot, spadać nagle, rzucanie się w dół
 鴫 bekas (rodzaj ptaka)
 鴬 słowik; wierzbownik japoński
 鴻 duży, wielki (ptak), dzika gęś; ogromny, potężny, zamożny, dobrze prosperujący
+鴾 ibis czubaty (ptak)
+鵄 kania (gatunek jastrzębia), puchacz (sowa); kielich / czara wina
 鵜 kormoran
 鵠 łabędź
 鵡 kakadu
+鵤 grubodziób (ptak)
 鵬 feniks
 鵯 szczeciak rudouchy (gatunek ptaka)
 鶏 kurczak
+鶩 kaczka domowa
 鶴 żuraw; bocian
+鶸 czyż(yk), dzwoniec (ptak); jasno żółto-zielone
 鶺 pliszka (ptak)
+鶻 orzeł, sokół
+鷂 krogulec 📖
+鷆 zielono-biały nakrapiany śpiewający ptak
+鷗 mewa, rybitwa
+鷦 strzyżyk (ptak)
 鷲 orzeł
 鷹 jastrząb
 鷺 czapla
+鷽 ptak z długim ogonem, gołąb, gil
 鸚 papuga, papużka
+鸛 japoński bocian
 鹵 sól 🧩
 鹸 zasolenie, słony smak
 鹿 jeleń
+麌 jeleń; dolec
 麒 chiński jednorożec; geniusz; żyrafa; jasny, świecący
 麓 podnóże góry
 麗 śliczny, piękny, ładny, pełen gracji, wdzięku, wspaniały, imponujący
 麟 chiński jednorożec; geniusz; żyrafa; jasny, błyszczący; bystry
+麥 pszenica
 麦 jęczmień, pszenica
+麩 lekki pszenno-glutenowy chleb
 麹 słód 📖; drożdże
 麺 kluski, makaron; mąka pszenna
 麻 konopie; len; uśmierzanie
@@ -5380,20 +5742,30 @@
 黄 żółty
 黍 proso
 黎 ciemny, czarny; dużo, wiele
+黑 czarne, ciemne, mroczne, złe, złowieszcze, złowrogie
 黒 czarny
 默 cichy, milczący, spokojny; ciemny
 黙 cisza, milczenie, bycie cicho, przestać mówić; pozostawianie tak, jak jest
 黛 pociemnione brwi
+點 punkt, ślad, plamka, kropka, kropka dziesiętna, przecinek
+黠 chytry, przebiegły, podstępny, cwaniacki
+黨 partia, frakcja, klika
 黹 haft, szycie 🧩
 黽 żaba 🧩
 鼎 trójnożny czajniczek
 鼓 bęben; uderzenie; budzenie, ożywienie; wykrzesanie
+鼕 bicie bębnów
 鼠 szczur, mysz; ciemnoszary
 鼬 łasica, skunks, gronostaj
 鼻 nos; pysk, ryj
 齊 podobny; taki sam, jednakowy, równy; Saito
 齋 buddyjskie jedzenie; pokój; religijne oczyszczenie; wielbienie, czcić; zapobieganie, unikanie, omijanie; podobny; jednakowy
+齏 dania przyprawione octem lub miso
+齒 ząb, zęby, uzębienie, koło zębate, zębatka
+齔 utrata zębów mlecznych przez dzieci; dziecko
+齡 wiek, epoka
 齢 wiek, lata
 龍 smok; imperium, imperialny, cesarski
+龜 żółw
 龝 jesień 💡
 龠 flet 🧩
